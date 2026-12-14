@@ -1,10 +1,11 @@
 {
-  "last_run": "2026-12-14T10:30:00Z",
-  "note": "Primeira execução. fcporto.ws não acessível (permissão de fetch não respondida). Itens abaixo vistos mas com datas inconsistentes entre fontes (FC Porto 3-1 Estrela da Amadora, 14.ª jornada: Notícias ao Minuto data de 15/12/2025); não tratados como novidade.",
+  "last_run": "2026-12-14T11:40:00Z",
+  "note": "2.ª execução: jogo 13/12 FC Porto 3-2 Estrela confirmado (A Bola, zerozero).",
   "seen": [
     "abola.pt/noticias/farioli-furioso-e-muito-dificil-competir-assim-2026121317323480895",
     "diadejogo.pt/noticias/fc-porto-estrela-farioli-muda-quatro-2026-12-13",
     "soccerway.com FC Porto vence Estrela da Amadora (3-1)",
-    "noticiasaominuto.com/desporto/2904819 FC Porto engata a sexta"
+    "noticiasaominuto.com/desporto/2904819 FC Porto engata a sexta",
+    "abola.pt FC Porto 3-2 Estrela notas 2026121323230259132"
   ]
 }
