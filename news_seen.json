@@ -1,6 +1,6 @@
 {
- "last_run": "2026-12-16T03:31:29Z",
- "note": "Sem novidades relevantes; nada enviado. fcporto.pt não foi lido (sem browser integrado nesta execução na nuvem); páginas principais de fcporto.ws, O Jogo, A Bola e Record sem permissão no WebFetch; consulta feita por pesquisa e artigos.",
+ "last_run": "2026-12-16T04:31:29Z",
+ "note": "Sem novidades relevantes; nada enviado. fcporto.pt não foi lido (sem browser integrado nesta execução na nuvem); página principal de fcporto.ws sem permissão no WebFetch; consulta feita por pesquisa, artigos e capas.",
  "seen": [
   "abola.pt/noticias/farioli-furioso-e-muito-dificil-competir-assim-2026121317323480895",
   "diadejogo.pt/noticias/fc-porto-estrela-farioli-muda-quatro-2026-12-13",
@@ -26,6 +26,7 @@
   "abola.pt 2026121518550637649 e 2026121519361813758, fcporto.ws: Zaidu renova (tema Zaidu)",
   "abola.pt 2026121521021561859: Jorge Mendes sobre Rodrigo Mora (ignorado, Mora já está na Roma)",
   "abola.pt 2026121518485472713 melhor onze da 14.ª jornada (secundário)",
-  "fcporto.ws/record 15/12: FC Porto diz ter áudios de elementos do Estrela a gritar pelo Benfica (mesmo tema do relatório dos delegados)"
+  "fcporto.ws/record 15/12: FC Porto diz ter áudios de elementos do Estrela a gritar pelo Benfica (mesmo tema do relatório dos delegados)",
+  "capas 16/12: O Jogo e A Bola destacam renovação de Zaidu (tema Zaidu); A Bola chamada de opinião 'FC Porto pode ser campeão como em 2002/2003' (secundário, só título)"
  ]
 }
