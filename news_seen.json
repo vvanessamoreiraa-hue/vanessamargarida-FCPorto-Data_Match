@@ -1,6 +1,6 @@
 {
-  "last_run": "2026-12-15T23:36:34Z",
-  "note": "Sem novidades relevantes desde o alerta anterior; nada enviado. fcporto.pt não foi legível (sem browser integrado) e fcporto.ws não foi aberto.",
+  "last_run": "2026-12-16T00:31:13Z",
+  "note": "Sem novidades relevantes desde o alerta anterior; nada enviado. fcporto.pt e fcporto.ws não foram abertos diretamente (sem browser integrado; WebFetch sem autorização); só pesquisa web.",
   "seen": [
     "abola.pt/noticias/farioli-furioso-e-muito-dificil-competir-assim-2026121317323480895",
     "diadejogo.pt/noticias/fc-porto-estrela-farioli-muda-quatro-2026-12-13",
@@ -16,6 +16,10 @@
     "tema: relatório dos delegados atribui insulto a Villas-Boas; FC Porto nega (abola 2026121507271030702, dn, observador, fcporto.ws)",
     "tema: Chelsea observa Samu (Mundo Deportivo via diadejogo.pt)",
     "abola.pt Zaidu lembra mensagem de Farioli 2026121519392900977 (tema Zaidu)",
-    "abola.pt gestor das redes do Estrela 2026121519123023498 (periférico, só título)"
+    "abola.pt gestor das redes do Estrela 2026121519123023498 (periférico, só título)",
+    "ojogo.pt/18159246 e 18159226, zerozero/1288271: Zaidu renovação oficializada (tema Zaidu)",
+    "ojogo.pt/18159249 entrevista Zaidu (tema Zaidu, secundário)",
+    "ojogo.pt/18159188 e 18159154: balanço/elogios a Samu (secundário)",
+    "fcporto.ws/ojogo/diadejogo: jantar de Natal do plantel 14/12 (secundário)"
   ]
 }
