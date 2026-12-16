@@ -1,6 +1,6 @@
 {
- "last_run": "2026-12-16T01:31:13Z",
- "note": "Sem novidades relevantes desde o alerta anterior; nada enviado. fcporto.pt não foi lido (sem browser integrado; fetch falhou); fcporto.ws só parcialmente, via pesquisa.",
+ "last_run": "2026-12-16T02:36:44Z",
+ "note": "Sem novidades relevantes; nada enviado. fcporto.pt não foi lido (sem browser integrado; WebFetch sem permissão); fcporto.ws só parcialmente, via página de artigo e pesquisa.",
  "seen": [
   "abola.pt/noticias/farioli-furioso-e-muito-dificil-competir-assim-2026121317323480895",
   "diadejogo.pt/noticias/fc-porto-estrela-farioli-muda-quatro-2026-12-13",
@@ -22,6 +22,9 @@
   "ojogo.pt/18159188 e 18159154: balanço/elogios a Samu (secundário)",
   "fcporto.ws/ojogo/diadejogo: jantar de Natal do plantel 14/12 (secundário)",
   "diadejogo.pt/noticias/fc-porto-aponta-outro-do-staff-na-defesa-de-villas-boas-2026-12-16 (repetição do desmentido já visto; tema relatório dos delegados)",
-  "record.pt / ojogo.pt/18159077 / jn.pt/18159097: FC Porto diz que as palavras foram de outro elemento do staff (mesmo tema)"
+  "record.pt / ojogo.pt/18159077 / jn.pt/18159097: FC Porto diz que as palavras foram de outro elemento do staff (mesmo tema)",
+  "abola.pt 2026121518550637649 e 2026121519361813758, fcporto.ws: Zaidu renova (tema Zaidu)",
+  "abola.pt 2026121521021561859: Jorge Mendes sobre Rodrigo Mora (ignorado, Mora já está na Roma)",
+  "abola.pt 2026121518485472713 melhor onze da 14.ª jornada (secundário)"
  ]
 }
