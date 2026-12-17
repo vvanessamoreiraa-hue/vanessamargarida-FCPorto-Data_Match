@@ -1,6 +1,6 @@
 {
- "last_run": "2026-12-17T11:31:17Z",
- "note": "17/12, corrida das 11h25: sem novidades relevantes. fcporto.pt não lido (sem browser integrado na nuvem; WebFetch ficou à espera de autorização sem resposta, tal como na homepage de fcporto.ws); vistos por pesquisa, um artigo de fcporto.ws e a página do FC Porto no record.pt (cópia das 00h30).",
+ "last_run": "2026-12-17T12:32:36Z",
+ "note": "17/12, corrida das 12h25: sem novidades relevantes. fcporto.pt e zerozero (página da equipa) não lidos (WebFetch falhou; sem browser integrado na nuvem); homepage de fcporto.ws sem autorização; vistos por pesquisa e pela página do FC Porto no record.pt (cópia das 00h30).",
  "seen": [
   "abola.pt/noticias/farioli-furioso-e-muito-dificil-competir-assim-2026121317323480895",
   "diadejogo.pt/noticias/fc-porto-estrela-farioli-muda-quatro-2026-12-13",
@@ -86,6 +86,9 @@
   "fcporto.ws/exigencias-do-rennes-dificultam-aproximacao-do-fc-porto-a-nagida 17/12 (rumor com base numa conta do X, sem valores; mesmo tema Nagida, por confirmar, não enviado)",
   "fcporto.ws/fc-porto-estreia-novo-equipamento-em-leiria 17/12 (equipamento, comercial, ignorado)",
   "maisfutebol/ojogo 18159729/record/noticiasaominuto 3100876/fcporto.ws: Miguel Nogueira apita o Famalicão x FC Porto (tema árbitros 15.ª jornada, já visto)",
-  "fcporto.ws / abola 2026121017122014975 / soccerway: FC Porto recusou propostas de Itália e Inglaterra por Borja Sainz no verão (artigos de 10-11/12, antigos, não enviado)"
+  "fcporto.ws / abola 2026121017122014975 / soccerway: FC Porto recusou propostas de Itália e Inglaterra por Borja Sainz no verão (artigos de 10-11/12, antigos, não enviado)",
+  "record.pt/.../fc-porto-doa-ambulancia e farioli-da-licao-de-lideranca; abola/record: centralização, FC Porto aplaude a Liga (institucional/formação, secundário)",
+  "dnoticias.pt 17/12 FC Porto em Leiria, Benfica recebe Tondela (antevisão; tema já visto)",
+  "record.pt/.../porta-aberta-a-renovacao (Farioli até 2028, notícia antiga de janeiro de 2026, ignorada)"
  ]
 }
