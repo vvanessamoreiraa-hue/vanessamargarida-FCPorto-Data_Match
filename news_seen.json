@@ -1,6 +1,6 @@
 {
- "last_run": "2026-12-17T04:31:29Z",
- "note": "17/12, corrida das 04h25: sem novidades relevantes. fcporto.pt não lido (sem browser integrado na nuvem) e página inicial do fcporto.ws não aberta (pedido de acesso sem resposta); visto através da pesquisa, um artigo do fcporto.ws, Dia de Jogo e listas de A Bola e Record (cópias de 16/12 12h30 e 17/12 00h30); zerozero não carregou.",
+ "last_run": "2026-12-17T05:31:24Z",
+ "note": "17/12, corrida das 05h25: sem novidades relevantes. fcporto.pt não lido (sem browser integrado na nuvem; WebFetch falhou) e página inicial do fcporto.ws não aberta (pedido de acesso sem resposta); visto através da pesquisa, da lista do Record (cópia de 17/12 00h30) e das capas de O Jogo e Record de 17/12; zerozero não carregou.",
  "seen": [
   "abola.pt/noticias/farioli-furioso-e-muito-dificil-competir-assim-2026121317323480895",
   "diadejogo.pt/noticias/fc-porto-estrela-farioli-muda-quatro-2026-12-13",
@@ -72,6 +72,9 @@
   "record.pt: FC Porto recebe 45 mil euros do COP para o Dragão Arena (outras modalidades, ignorado)",
   "diadejogo.pt/noticias/farioli-sobre-zaidu-disse-que-queria-ficar-2026-12-17 (declarações da antevisão sobre Zaidu; tema já visto)",
   "superportistas.pt (11/11) e golo.fm (03/01/2026): FC Porto fecha a porta a saídas em janeiro (notícias antigas, ignoradas)",
-  "abola.pt/noticias/barba-e-cabelo-de-17-de-dezembro-de-2026-2026121622260908615 (cartoon, ignorado)"
+  "abola.pt/noticias/barba-e-cabelo-de-17-de-dezembro-de-2026-2026121622260908615 (cartoon, ignorado)",
+  "record.pt: Leonardo Jardim vê o FC Porto favorito ao título (opinião de ex-treinador de outro clube, ignorado)",
+  "record.pt: geração da U. Leiria que fez história no FC Porto (histórico, ignorado)",
+  "capas 17/12 O Jogo e Record (superportistas.pt): destaque para o Sporting, sem destaque do FC Porto"
  ]
 }
