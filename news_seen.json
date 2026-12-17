@@ -1,6 +1,6 @@
 {
- "last_run": "2026-12-17T08:25:57Z",
- "note": "17/12, corrida das 08h25: sem novidades relevantes. fcporto.pt e fcporto.ws não abertos (sem browser integrado na nuvem); visto através da pesquisa.",
+ "last_run": "2026-12-17T09:31:03Z",
+ "note": "17/12, corrida das 09h25: sem novidades relevantes. fcporto.pt e fcporto.ws não abertos (sem browser integrado na nuvem; WebFetch ao fcporto.ws sem autorização); visto através da pesquisa.",
  "seen": [
   "abola.pt/noticias/farioli-furioso-e-muito-dificil-competir-assim-2026121317323480895",
   "diadejogo.pt/noticias/fc-porto-estrela-farioli-muda-quatro-2026-12-13",
@@ -80,6 +80,8 @@
   "fcporto.ws/italianos-voltam-a-carga-por-francisco-moura (artigo de 12/12, mesmo tema Fiorentina já visto)",
   "ojogo.pt/18159816 resumo do dia 16/12 (suspensão de Villas-Boas, antevisão; temas já vistos)",
   "4gnews/revistaoeste/record jogos-em-direto: onde e a que horas ver UD Leiria x FC Porto (secundário)",
-  "capa A Bola 17/12 (superportistas.pt): destaque para o Sporting, sem manchete do FC Porto"
+  "capa A Bola 17/12 (superportistas.pt): destaque para o Sporting, sem manchete do FC Porto",
+  "diadejogo.pt/noticias/farioli-poupa-alguns-titulares-em-leiria-2026-12-17 (rotação e ausências; tema antevisão, já visto)",
+  "abola.pt 2026121617092290919 e ojogo.pt/18159809: onze provável para Leiria (previsão; tema já visto)"
  ]
 }
