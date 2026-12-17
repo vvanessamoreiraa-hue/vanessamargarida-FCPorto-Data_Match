@@ -1,6 +1,6 @@
 {
- "last_run": "2026-12-17T07:35:00Z",
- "note": "17/12, corrida das 07h25: sem novidades relevantes. fcporto.pt e fcporto.ws não lidos (sem browser integrado na nuvem; WebFetch ficou à espera de autorização que ninguém deu); visto através da pesquisa (o poste.pt e a página de capas do superportistas só tinham cópias antigas).",
+ "last_run": "2026-12-17T08:25:57Z",
+ "note": "17/12, corrida das 08h25: sem novidades relevantes. fcporto.pt e fcporto.ws não abertos (sem browser integrado na nuvem); visto através da pesquisa.",
  "seen": [
   "abola.pt/noticias/farioli-furioso-e-muito-dificil-competir-assim-2026121317323480895",
   "diadejogo.pt/noticias/fc-porto-estrela-farioli-muda-quatro-2026-12-13",
@@ -77,6 +77,9 @@
   "record.pt: geração da U. Leiria que fez história no FC Porto (histórico, ignorado)",
   "capas 17/12 O Jogo e Record (superportistas.pt): destaque para o Sporting, sem destaque do FC Porto",
   "record.pt: FC Porto nota atitude provocatória em João Gonçalves (rescaldo do jogo com o Estrela; secundário, só título)",
-  "fcporto.ws/italianos-voltam-a-carga-por-francisco-moura (artigo de 12/12, mesmo tema Fiorentina já visto)"
+  "fcporto.ws/italianos-voltam-a-carga-por-francisco-moura (artigo de 12/12, mesmo tema Fiorentina já visto)",
+  "ojogo.pt/18159816 resumo do dia 16/12 (suspensão de Villas-Boas, antevisão; temas já vistos)",
+  "4gnews/revistaoeste/record jogos-em-direto: onde e a que horas ver UD Leiria x FC Porto (secundário)",
+  "capa A Bola 17/12 (superportistas.pt): destaque para o Sporting, sem manchete do FC Porto"
  ]
 }
