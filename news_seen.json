@@ -1,6 +1,6 @@
 {
- "last_run": "2026-12-18T09:35:00Z",
- "note": "18/12 09h25: sem novidades relevantes; fcporto.pt sem acesso (sem browser integrado), fcporto.ws via WebFetch ok.",
+ "last_run": "2026-12-18T11:40:00Z",
+ "note": "18/12 11h25: sem novidades relevantes; fcporto.pt e fcporto.ws sem acesso direto (sem browser integrado, WebFetch bloqueado), pesquisa web sem resultados novos.",
  "seen": [
   "abola.pt/noticias/farioli-furioso-e-muito-dificil-competir-assim-2026121317323480895",
   "diadejogo.pt/noticias/fc-porto-estrela-farioli-muda-quatro-2026-12-13",
@@ -109,6 +109,9 @@
   "diadejogo.pt martim-fernandes-sai-de-leiria-com-gelo-no-joelho 17/12 (Record/beloud): gelo no joelho esquerdo, sem diagnostico nem paragem; aguardar parte medico/antevisao Famalicao (nao enviado)",
   "diadejogo.pt ricardo-silva-encontra-fc-porto-de-farioli-em-famalicao-2026-12-18 (antevisao historial, Famalicao x FC Porto 21/12 20h45; secundario)",
   "fcporto.ws 17/12 'Varandas volta a atacar o FC Porto: rufias a insultar o treinador' (tema Villas-Boas/Estrela, so titulo, nao confirmado por 2.a fonte; nao enviado)",
-  "fcporto.ws 17/12: Farioli sobre Moura/Inbeom/relvado (tema declaracoes pos-Leiria, ja enviado)"
+  "fcporto.ws 17/12: Farioli sobre Moura/Inbeom/relvado (tema declaracoes pos-Leiria, ja enviado)",
+  "abola.pt 2026121811191387485: treino aberto no Dragão a 1/1/2027 (evento para adeptos, ignorado)",
+  "transferfeed/fcporto.ws: rumor Joaquin Seys (Club Brugge), notícias de meses atrás, sem novidade, não enviado",
+  "flashscore.pt FC Porto mantém quatro baixas para Famalicão (artigo de época anterior, ignorado)"
  ]
 }
