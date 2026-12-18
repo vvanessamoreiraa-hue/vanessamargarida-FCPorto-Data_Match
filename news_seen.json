@@ -1,6 +1,6 @@
 {
- "last_run": "2026-12-18T02:35:00Z",
- "note": "18/12 02h25: novo = declarações pós-jogo de Farioli (Leiria 0-2); fcporto.pt/ws inacessíveis, sem browser integrado.",
+ "last_run": "2026-12-18T08:40:00Z",
+ "note": "18/12 08h25: sem novidades relevantes; fcporto.pt/ws inacessiveis (sem browser integrado, WebFetch sem permissao).",
  "seen": [
   "abola.pt/noticias/farioli-furioso-e-muito-dificil-competir-assim-2026121317323480895",
   "diadejogo.pt/noticias/fc-porto-estrela-farioli-muda-quatro-2026-12-13",
@@ -105,6 +105,7 @@
   "abola.pt 2026121719413975230: polemica lance anulado aos 30 (incluido no resumo)",
   "soccerway Farioli atualiza Samu, perdoa Martim (jogo com o Arouca, 7.ª jornada; antigo, ignorado)",
   "tema: declarações pós-jogo Farioli Leiria (record mas-decisoes-por-culpa-do-campo, relvado, diadejogo farioli-primeira-parte-teve-muitos-erros 17/12) (ENVIADO 18/12)",
-  "abola.pt 2026121722593618520 Barba e Cabelo (cartoon, ignorado)"
+  "abola.pt 2026121722593618520 Barba e Cabelo (cartoon, ignorado)",
+  "diadejogo.pt martim-fernandes-sai-de-leiria-com-gelo-no-joelho 17/12 (Record/beloud): gelo no joelho esquerdo, sem diagnostico nem paragem; aguardar parte medico/antevisao Famalicao (nao enviado)"
  ]
 }
