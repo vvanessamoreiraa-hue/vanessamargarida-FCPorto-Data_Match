@@ -1,6 +1,6 @@
 {
- "last_run": "2026-12-18T11:40:00Z",
- "note": "18/12 11h25: sem novidades relevantes; fcporto.pt e fcporto.ws sem acesso direto (sem browser integrado, WebFetch bloqueado), pesquisa web sem resultados novos.",
+ "last_run": "2026-12-18T12:35:00Z",
+ "note": "18/12 12h25: sem novidades relevantes; browser integrado indisponivel, fcporto.ws/fcporto.pt sem acesso direto; pesquisa web sem novidades.",
  "seen": [
   "abola.pt/noticias/farioli-furioso-e-muito-dificil-competir-assim-2026121317323480895",
   "diadejogo.pt/noticias/fc-porto-estrela-farioli-muda-quatro-2026-12-13",
@@ -112,6 +112,9 @@
   "fcporto.ws 17/12: Farioli sobre Moura/Inbeom/relvado (tema declaracoes pos-Leiria, ja enviado)",
   "abola.pt 2026121811191387485: treino aberto no Dragão a 1/1/2027 (evento para adeptos, ignorado)",
   "transferfeed/fcporto.ws: rumor Joaquin Seys (Club Brugge), notícias de meses atrás, sem novidade, não enviado",
-  "flashscore.pt FC Porto mantém quatro baixas para Famalicão (artigo de época anterior, ignorado)"
+  "flashscore.pt FC Porto mantém quatro baixas para Famalicão (artigo de época anterior, ignorado)",
+  "abola.pt 2026121723375346986 e video 2026121808154873532: Pedro Henriques considera golo anulado ao Leiria erro (opiniao; tema lance aos 30', ja incluido no resumo)",
+  "abola.pt 2026121811065479245: votacao onze Famalicao (secundario); abola 2026121810143286690 camisola Natal (comercial, ignorado)",
+  "noticiasaominuto 2925783: mercado janeiro (artigo de 25/01/2026, antigo, ignorado)"
  ]
 }
