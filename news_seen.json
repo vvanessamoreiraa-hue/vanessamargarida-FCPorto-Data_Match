@@ -1,6 +1,6 @@
 {
- "last_run": "2026-12-19T01:35:00Z",
- "note": "19/12 ~01h30: sem novidades relevantes; browser integrado indisponivel, fcporto.pt/fcporto.ws sem acesso (WebFetch sem permissao); pesquisas so devolveram resultados antigos ou ja vistos.",
+ "last_run": "2026-12-19T02:35:00Z",
+ "note": "19/12 ~02h30: sem novidades relevantes; browser integrado indisponivel, WebFetch de fcporto.pt/fcporto.ws sem permissao; pesquisas so devolveram itens ja vistos.",
  "seen": [
   "abola.pt/noticias/farioli-furioso-e-muito-dificil-competir-assim-2026121317323480895",
   "diadejogo.pt/noticias/fc-porto-estrela-farioli-muda-quatro-2026-12-13",
@@ -116,6 +116,7 @@
   "abola.pt 2026121723375346986 e video 2026121808154873532: Pedro Henriques considera golo anulado ao Leiria erro (opiniao; tema lance aos 30', ja incluido no resumo)",
   "abola.pt 2026121811065479245: votacao onze Famalicao (secundario); abola 2026121810143286690 camisola Natal (comercial, ignorado)",
   "noticiasaominuto 2925783: mercado janeiro (artigo de 25/01/2026, antigo, ignorado)",
-  "abola.pt 2026121813585704575 (18/12 14h05): Vasco Sousa e Gimenez em treino condicionado (tema ja visto); Eduardo Ferreira (equipa B) treinou com Farioli (secundario, nao enviado)"
+  "abola.pt 2026121813585704575 (18/12 14h05): Vasco Sousa e Gimenez em treino condicionado (tema ja visto); Eduardo Ferreira (equipa B) treinou com Farioli (secundario, nao enviado)",
+  "ojogo.pt/18160443 duas ausências e jogador da equipa B na preparação para Famalicão (mesmo tema Vasco Sousa/Gimenez/Eduardo Ferreira, já visto, não enviado)"
  ]
 }
