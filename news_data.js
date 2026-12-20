@@ -2,6 +2,15 @@
 // tags: "fcporto" | "farioli" | id de jogador (ver PEOPLE em index.html). time: "HH:MM" ou "" se desconhecida.
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 window.NEWS = [
+{date:"2026-12-20",time:"11:40",tags:["froholdt","fcporto"],status:"Por confirmar",
+ title:"Arsenal lidera corrida a Froholdt; cláusula de 100 M€",
+ text:"A Bola, citando imprensa britânica, diz que o Arsenal passou à frente de Liverpool e Manchester United na corrida ao médio dinamarquês; Real Madrid acompanha e Tottenham, Chelsea e Manchester City observam. O que está confirmado é a renovação até 2031 com cláusula de 100 M€ (DN). O interesse do Arsenal não tem confirmação oficial, e o FC Porto não deverá negociar abaixo desse valor em janeiro.",
+ bars:[["Cláusula",100]],barUnit:"M€",
+ sources:[["A Bola","https://www.abola.pt/noticias/loucura-por-froholdt-arsenal-lidera-corrida-de-euro100-milhoes-com-mourinho-a-espreita-2026122011404974008"],["DN (renovação e cláusula)","https://www.dn.pt/desporto/froholdt-renova-com-o-fc-porto-e-junta-se-ao-clube-dos-100-milhes-de-euros"],["SoccerNews","https://www.soccernews.com/porto-victor-froholdt-new-contract-100m-release-clause/409731/"]]},
+{date:"2026-12-20",time:"08:37",tags:["prpic","fcporto"],status:"Por confirmar",
+ title:"FC Porto pondera emprestar Prpic em janeiro",
+ text:"O central croata Dominik Prpic, de 22 anos, tem só dois jogos pela equipa principal esta época. Segundo o Bola na Rede, o clube pensa cedê-lo por empréstimo em janeiro para ganhar minutos; A Bola diz que só sairá com garantias adequadas. Sem destino nem valores, e sem confirmação do clube.",
+ sources:[["Dia de Jogo","https://diadejogo.pt/noticias/fc-porto-com-ideia-de-emprestar-prpic-em-janeiro-2026-12-20"],["A Bola (leitores/onze, 20/12)","https://www.abola.pt/noticias/renovacao-quase-total-leitores-ja-votaram-onze-do-fc-porto-para-famalicao-2026122011012709649"]]},
 {date:"2026-12-18",time:"",tags:["fcporto"],status:"Por confirmar",
  title:"Nagida (Rennes): Milan avança primeiro e Rennes pede 40 M€",
  text:"O FC Porto é apontado como interessado no lateral-esquerdo Mahamadou Nagida desde outubro. A Bola (16/12, 10:13) diz que o Milan de Rúben Amorim o definiu como prioridade para janeiro; o Dia de Jogo (18/12) refere que o Rennes pede 40 M€. É rumor de mercado, sem confirmação oficial.",
