@@ -91,7 +91,7 @@ function newsCard(n){
 }
 function listFor(tag){return window.NEWS.filter(function(n){return !tag||n.tags.indexOf(tag)>-1}).sort(function(a,b){return (b.date+(b.time||"00:00")).localeCompare(a.date+(a.time||"00:00"))})}
 function count(id){return listFor(id).length}
-var TABS=[["geral","Geral"],["fcporto","FC Porto"],["farioli","Farioli"],["jogadores","Jogadores"]];
+var TABS=[["geral","Notícias"],["fcporto","FC Porto"],["farioli","Farioli"],["jogadores","Jogadores"]];
 var main=document.getElementById("main"),tabs=document.getElementById("tabs");
 function renderTabs(cur){tabs.innerHTML=TABS.map(function(t){return '<button role="tab" aria-selected="'+(t[0]===cur)+'" data-t="'+t[0]+'">'+t[1]+'</button>'}).join("")}
 function show(tab,person){
@@ -104,7 +104,7 @@ function show(tab,person){
   h='<div class="head">'+avatar(f)+'<div><h2>'+f.name+'</h2><div class="meta">Treinador · '+count("farioli")+' notícia(s)</div></div></div>'+listFor("farioli").map(newsCard).join("");
  }else if(tab==="fcporto"){
   h='<div class="head">'+crest()+'<div><h2>FC Porto</h2><div class="meta">Clube, jogos e direção</div></div></div>'+listFor("fcporto").map(newsCard).join("");
- }else{h='<div class="meta" style="margin:8px 0">Todas as notícias, da mais recente para a mais antiga.</div>'+listFor().map(newsCard).join("")}
+ }else{h='<div class="meta" style="margin:8px 0">Todas as notícias já enviadas, da mais recente para a mais antiga.</div>'+listFor().map(newsCard).join("")}
  main.innerHTML=h;window.scrollTo(0,0);
 }
 document.addEventListener("click",function(e){var t=e.target.closest("[data-t]"),p=e.target.closest("[data-p]");if(p)show("jogadores",p.dataset.p);else if(t)show(t.dataset.t)});

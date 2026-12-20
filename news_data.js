@@ -2,6 +2,15 @@
 // tags: "fcporto" | "farioli" | id de jogador (ver PEOPLE em index.html). time: "HH:MM" ou "" se desconhecida.
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 window.NEWS = [
+{date:"2026-12-18",time:"",tags:["fcporto"],status:"Por confirmar",
+ title:"Nagida (Rennes): Milan avança primeiro e Rennes pede 40 M€",
+ text:"O FC Porto é apontado como interessado no lateral-esquerdo Mahamadou Nagida desde outubro. A Bola (16/12, 10:13) diz que o Milan de Rúben Amorim o definiu como prioridade para janeiro; o Dia de Jogo (18/12) refere que o Rennes pede 40 M€. É rumor de mercado, sem confirmação oficial.",
+ bars:[["Pedido Rennes",40]],barUnit:"M€",
+ sources:[["A Bola","https://www.abola.pt/noticias/prenda-no-sapatinho-amorim-define-alvo-prioritario-para-o-mercado-2026121610135056399"],["Dia de Jogo","https://diadejogo.pt/noticias/nagida-rennes-pede-40-m-porto-entre-interessados-2026-12-18"],["Bola na Rede","https://bolanarede.pt/internacional/liga-italiana/ac-milan-de-ruben-amorim-quer-antecipar-se-ao-fc-porto-no-mercado-e-define-prioridade-para-janeiro/"]]},
+{date:"2026-12-15",time:"07:27",tags:["fcporto"],status:"Por confirmar",
+ title:"Relatório dos delegados atribui insultos a Villas-Boas; FC Porto nega",
+ text:"Segundo A Bola, o relatório dos delegados do jogo com o Estrela refere insultos de André Villas-Boas a elementos do adversário. O FC Porto nega e diz que as palavras foram de outro elemento do staff. A 16/12 o Conselho de Disciplina suspendeu Villas-Boas por 30 dias (ver notícia seguinte), mas o que foi realmente dito continua a ser a versão de cada parte.",
+ sources:[["A Bola","https://abola.pt/noticias/filhos-da-p-vao-para-a-toca-relatorio-revela-insultos-de-villas-boas-a-elementos-do-estrela-2026121507271030702"],["Record","https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/palavras-exaltadas-de-villas-boas-empurroes-e-o-que-mostram-as-imagens-de-cctv-os-relatorios-do-fc-porto-e-amadora"],["RTP","https://www.rtp.pt/noticias/futebol-nacional/presidente-da-liga-apela-a-contencao-apos-polemica-no-fc-porto-estrela-da-amadora_d1785626"]]},
 {date:"2026-12-20",time:"",tags:["alan-varela","fcporto"],status:"Por confirmar",
  title:"Rumor de 8 M€ por Alan Varela; SAD diz não ter propostas",
  text:"O jornalista argentino Fernando Czyz noticiou uma oferta de 8 milhões de euros por Alan Varela (o Nottingham Forest é citado). A imprensa portuguesa diz que a SAD não recebeu qualquer proposta e não aceitaria esse valor. Varela tem contrato até 2030, com cláusula de 75 M€. A oferta em si não está confirmada.",
