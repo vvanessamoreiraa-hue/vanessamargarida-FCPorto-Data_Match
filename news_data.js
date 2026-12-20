@@ -2,6 +2,11 @@
 // tags: "fcporto" | "farioli" | id de jogador (ver PEOPLE em index.html). time: "HH:MM" ou "" se desconhecida.
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 window.NEWS = [
+{date:"2026-12-20",time:"14:24",tags:["farioli","fcporto","francisco-moura","pietuszewski","pablo-rosario","gimenez","alan-varela"],status:"Opinião",
+ title:"Farioli na antevisão ao Famalicão: «não acredito que alguém queira sair»",
+ text:"Na conferência de imprensa antes do jogo de segunda-feira (21/12, 20h45, 15.ª jornada), Farioli disse não acreditar que alguém queira sair em janeiro, mesmo com boas propostas, e que não comenta alvos nem rivais. Lembrou que 27 dos 29 jogadores já foram titulares e que só há dois avançados disponíveis (Gimenez fora). Sobre Moura, disse que foi dos melhores nos treinos e continua opção; sobre Pietuszewski, que podia ter feito mais nos últimos jogos mas tem evoluído muito; sobre Rosario, que é importante por jogar em várias posições. São declarações do treinador (opinião); a indisponibilidade de Gimenez é confirmada por mais do que uma fonte.",
+ bars:[["Titulares já utilizados",27],["Plantel",29]],barUnit:"jogadores",
+ sources:[["A Bola (tudo o que disse)","https://www.abola.pt/noticias/mercado-com-rivais-incluidos-moura-e-pietuszewski-tudo-o-que-disse-farioli-2026122013362701192"],["Dia de Jogo (mercado)","https://diadejogo.pt/noticias/mercado-farioli-nao-acredito-que-alguem-queira-sair-2026-12-20"],["A Bola (Moura)","https://www.abola.pt/noticias/farioli-moura-continuara-a-ser-uma-opcao-para-o-presente-e-para-o-futuro-2026122013530244784"],["FC Porto.ws","https://www.fcporto.ws/francesco-farioli-anteve-o-fc-famalicao-os-jogadores-estao-focados-em-ajudar-o-fc-porto/"]]},
 {date:"2026-12-20",time:"11:40",tags:["froholdt","fcporto"],status:"Por confirmar",
  title:"Arsenal lidera corrida a Froholdt; cláusula de 100 M€",
  text:"A Bola, citando imprensa britânica, diz que o Arsenal passou à frente de Liverpool e Manchester United na corrida ao médio dinamarquês; Real Madrid acompanha e Tottenham, Chelsea e Manchester City observam. O que está confirmado é a renovação até 2031 com cláusula de 100 M€ (DN). O interesse do Arsenal não tem confirmação oficial, e o FC Porto não deverá negociar abaixo desse valor em janeiro.",
