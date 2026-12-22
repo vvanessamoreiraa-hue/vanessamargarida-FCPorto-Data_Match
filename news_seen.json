@@ -1,6 +1,6 @@
 {
- "last_run": "2026-12-22T03:35:00.000Z",
- "note": "22/12 ~03h30: sem novidades relevantes da equipa A desde Famalicão 3-4 (pesquisas só devolveram artigos já vistos de 20-21/12).",
+ "last_run": "2026-12-22T04:35:00.000Z",
+ "note": "22/12 ~04h30: sem novidades relevantes da equipa A desde Famalicão 3-4 (pesquisas só devolveram artigos antigos; fcporto.ws não acessível via WebFetch).",
  "seen": [
   "abola.pt/noticias/farioli-furioso-e-muito-dificil-competir-assim-2026121317323480895",
   "diadejogo.pt/noticias/fc-porto-estrela-farioli-muda-quatro-2026-12-13",
@@ -156,6 +156,7 @@
   "fcporto.ws onze Famalicão 19:53, diadejogo onzes iniciais, abola 2026122119181613428, record 20261221-193456 (onze oficial; enviado, 21/12 20h35)",
   "pesquisas 21/12 22h27: sem notícias novas fora do jogo; resultado final ainda não confirmado em fontes (temas já vistos)",
   "Famalicão 3-4 FC Porto final: observador liveblog, tvi crónica, sapo, ojogo 18161559, golo.fm, fcporto.ws Samu MVP (21/12 23h40, enviado)",
-  "pesquisas 22/12 02h30: só artigos antigos (Farioli/Famalicão abril, mercado/Samu), nada novo; fcporto.ws não acessível via WebFetch"
+  "pesquisas 22/12 02h30: só artigos antigos (Farioli/Famalicão abril, mercado/Samu), nada novo; fcporto.ws não acessível via WebFetch",
+  "pesquisas 22/12 04h30: só artigos antigos (Farioli/Famalicão 2025-26, mercado), nada novo"
  ]
 }
