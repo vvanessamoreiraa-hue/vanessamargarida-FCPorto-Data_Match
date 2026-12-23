@@ -2,6 +2,11 @@
 // tags: "fcporto" | "farioli" | id de jogador (ver PEOPLE em index.html). time: "HH:MM" ou "" se desconhecida.
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 window.NEWS = [
+{date:"2026-12-23",time:"08:59",tags:["fcporto","farioli"],status:"Opinião",
+ title:"Dragões Diário: FC Porto contesta contagem de amarelos e lembra a liderança",
+ text:"Na newsletter oficial Dragões Diário, o clube critica o escrutínio mediático à disciplina da equipa: diz que a contagem de amarelos desapareceu da imprensa depois da 10.ª jornada, apesar de o FC Porto ter recebido 10 amarelos nas primeiras 10 jornadas e 19 nas últimas cinco, com um número de faltas por jogo praticamente igual. Defende que os cartões não se medem assim e que dependem do local, da forma e do que a falta impede, e sublinha que a equipa mantém a liderança. É uma posição do próprio clube (opinião); os números são os que o clube apresenta e só foram encontrados nesta fonte, não verificados de forma independente.",
+ bars:[["Amarelos J1-J10",10],["Amarelos últimas 5 jornadas",19]],
+ sources:[["A Bola","https://www.abola.pt/noticias/fc-porto-dispara-em-varias-frentes-missao-cumprida-o-sapatinho-veio-cheio-2026122308591499831"]]},
 {date:"2026-12-21",time:"",tags:["fcporto"],status:"Confirmada",
  title:"Taça de Portugal: FC Porto recebe o Mafra nos quartos de final",
  text:"O sorteio ditou que o FC Porto recebe o CD Mafra (Liga 3) nos quartos de final da Taça de Portugal, a disputar entre 2 e 4 de fevereiro de 2027. Se passar, as meias-finais podem trazer um clássico com o Benfica (caso os encarnados eliminem o vencedor do Farense-Académica). A data e a hora exatas do jogo ainda não foram divulgadas. Confirmado no site oficial do clube e em vários meios independentes.",
