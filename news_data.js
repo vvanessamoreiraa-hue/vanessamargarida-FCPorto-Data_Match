@@ -2,6 +2,10 @@
 // tags: "fcporto" | "farioli" | id de jogador (ver PEOPLE em index.html). time: "HH:MM" ou "" se desconhecida.
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 window.NEWS = [
+{date:"2026-12-23",time:"13:28",tags:["martim-fernandes","vasco-sousa","gimenez","farioli","fcporto"],status:"Por confirmar",
+ title:"Martim Fernandes recuperado; Vasco Sousa e Gimenez continuam condicionados",
+ text:"O plantel regressou aos treinos no Olival na quarta-feira e, segundo A Bola, Martim Fernandes está clinicamente apto, depois de ter falhado o jogo em Famalicão por precaução (desconforto num adutor sentido em Leiria). Vasco Sousa e Santiago Gimenez mantêm trabalho condicionado e acompanhamento médico. O próximo jogo é a receção ao Nacional, na 16.ª jornada da Liga, na segunda-feira às 20h45, no Dragão. Só foi possível confirmar numa fonte (A Bola); falta confirmação do parte clínico oficial do clube.",
+ sources:[["A Bola","https://www.abola.pt/noticias/fc-porto-uma-boa-noticia-para-farioli-2026122313283580382"]]},
 {date:"2026-12-23",time:"08:59",tags:["fcporto","farioli"],status:"Opinião",
  title:"Dragões Diário: FC Porto contesta contagem de amarelos e lembra a liderança",
  text:"Na newsletter oficial Dragões Diário, o clube critica o escrutínio mediático à disciplina da equipa: diz que a contagem de amarelos desapareceu da imprensa depois da 10.ª jornada, apesar de o FC Porto ter recebido 10 amarelos nas primeiras 10 jornadas e 19 nas últimas cinco, com um número de faltas por jogo praticamente igual. Defende que os cartões não se medem assim e que dependem do local, da forma e do que a falta impede, e sublinha que a equipa mantém a liderança. É uma posição do próprio clube (opinião); os números são os que o clube apresenta e só foram encontrados nesta fonte, não verificados de forma independente.",
