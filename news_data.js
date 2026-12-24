@@ -2,6 +2,10 @@
 // tags: "fcporto" | "farioli" | id de jogador (ver PEOPLE em index.html). time: "HH:MM" ou "" se desconhecida.
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 window.NEWS = [
+{date:"2026-12-24",time:"17:25",tags:["farioli","fcporto"],status:"Opinião",
+ title:"Farioli quer um mercado de janeiro \"cirúrgico\" (entrevista a O Jogo)",
+ text:"Numa entrevista a O Jogo, cuja versão completa sai a 25 de dezembro, Francesco Farioli diz querer um mercado de janeiro cirúrgico: equilibrar o plantel mexendo só no indispensável, sem perturbar a dinâmica do grupo. O treinador afirma que ser campeão nacional não é motivo para descansar, aponta como momentos marcantes a pré-época no Algarve, a vitória em Braga e o dia em que o título ficou garantido, e avisa que jogar de três em três dias exige concentração, o grande teste da época. O Jogo escolheu-o Personalidade do Ano (Prémio Carlos Machado). São declarações do treinador (opinião); não há nomes nem valores de contratações ou saídas, e o texto integral da entrevista ainda não pôde ser lido, só o resumo do Dia de Jogo.",
+ sources:[["Dia de Jogo","https://diadejogo.pt/noticias/farioli-quer-fc-porto-cirurgico-no-mercado-de-janeiro-2026-12-24"],["O Jogo (entrevista)","https://www.ojogo.pt/futebol/artigo/a-pagina-escrita-as-bandeiras-vermelhas-e-verdes-e-o-mercado-farioli-numa-entrevista-a-nao-perder/18162496"]]},
 {date:"2026-12-23",time:"13:28",tags:["martim-fernandes","vasco-sousa","gimenez","farioli","fcporto"],status:"Por confirmar",
  title:"Martim Fernandes recuperado; Vasco Sousa e Gimenez continuam condicionados",
  text:"O plantel regressou aos treinos no Olival na quarta-feira e, segundo A Bola, Martim Fernandes está clinicamente apto, depois de ter falhado o jogo em Famalicão por precaução (desconforto num adutor sentido em Leiria). Vasco Sousa e Santiago Gimenez mantêm trabalho condicionado e acompanhamento médico. O próximo jogo é a receção ao Nacional, na 16.ª jornada da Liga, na segunda-feira às 20h45, no Dragão. Só foi possível confirmar numa fonte (A Bola); falta confirmação do parte clínico oficial do clube.",
