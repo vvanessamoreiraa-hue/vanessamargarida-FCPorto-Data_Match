@@ -2,6 +2,10 @@
 // tags: "fcporto" | "farioli" | id de jogador (ver PEOPLE em index.html). time: "HH:MM" ou "" se desconhecida.
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 window.NEWS = [
+{date:"2026-12-25",time:"16:24",tags:["martim-fernandes","gimenez","fcporto"],status:"Por confirmar",
+ title:"FC Porto deverá ter de novo Martim Fernandes e Gimenez de fora frente ao Nacional",
+ text:"O Dia de Jogo, citando A Bola, noticia que Martim Fernandes e Santiago Gimenez estão lesionados e vão falhar a receção ao Nacional (segunda-feira, 28 de dezembro, 20h45, Dragão). Não foram divulgados a zona da lesão nem o diagnóstico. Atenção: a 23/12 a mesma A Bola e a Bola na Rede indicavam Martim Fernandes apto, pelo que há uma alteração por esclarecer; Gimenez já estava condicionado. Só foi possível confirmar numa fonte, sem parte clínico oficial do clube.",
+ sources:[["Dia de Jogo (25/12, 16h24)","https://diadejogo.pt/noticias/fc-porto-sem-martim-fernandes-e-gimenez-2026-12-25"],["Bola na Rede (23/12, estado anterior)","https://bolanarede.pt/nacional/porto/fc-porto-inicia-preparacao-para-o-cd-nacional-com-dois-nomes-no-boletim-clinico/"]]},
 {date:"2026-12-25",time:"12:18",tags:["farioli","fcporto"],status:"Opinião",
  title:"Farioli sobre a Champions: \"agora temos os pontos que merecemos\"; objetivo é o top-24 e, se der, o top-8",
  text:"Na entrevista a O Jogo, Farioli considera justos os nove pontos do FC Porto na Liga dos Campeões (derrotas com Manchester City, Bétis e PSV; vitórias com Feyenoord, Nápoles e Liverpool). A prioridade é garantir o top-24 e, havendo hipótese, tentar o top-8 e os oitavos de final diretamente. Faltam dois jogos: FC Porto x Slavia Praga (19 de janeiro) e LASK x FC Porto (27 de janeiro), ambos difíceis, até porque o Slavia venceu o Bayern por 5-3. Lamenta não ter pontuado em Sevilha e com o PSV e admite que ganhar os dois jogos pode não chegar para o top-8. São declarações do treinador (opinião); os resultados e o calendário são factos. Só foi possível ler o resumo do Dia de Jogo, não o texto integral de O Jogo. Próximo jogo: Nacional, segunda-feira, 28 de dezembro, 20h45.",
