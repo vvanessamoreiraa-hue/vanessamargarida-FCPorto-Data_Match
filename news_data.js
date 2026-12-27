@@ -3,6 +3,15 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-27",time:"13:08",tags:["farioli","gimenez","samu","bednarek","fcporto"],status:"Opinião",
+ title:"Farioli antes do Nacional: \"amanhã é só o Nacional\", amarelos em alta e Gimenez fora",
+ text:"Na antevisão ao jogo de segunda-feira, às 20h45, no Dragão, Farioli disse que vai ver o dérbi Benfica-Sporting mas que nada o distrai do Nacional, que soma 1,7 pontos por jogo nas últimas partidas, a melhor média da época. O treinador apontou um aumento de 250% nos cartões amarelos com o mesmo número de faltas, brincou com uma nova série, a \"House of Yellow Cards\", e achou justo o amarelo a Bednarek em Famalicão, embora a falta pudesse ter sido gerida de outra forma. Segundo o Dia de Jogo, Gimenez falha o Nacional, já treina no relvado e é esperado para a Taça de Portugal. Sobre Samu, Farioli referiu que também está sempre nas manchetes (título de O Jogo, sem a página aberta).",
+ sources:[["Dia de Jogo","https://diadejogo.pt/noticias/farioli-sobre-o-derbi-amanha-e-so-o-nacional-2026-12-27"],["A Bola","https://www.abola.pt/noticias/farioli-nao-tenho-acordo-com-a-netflix-mas-temos-uma-nova-serie-a-house-of-yellow-cards-2026122711473376063"],["O Jogo","https://www.ojogo.pt/futebol/artigo/farioli-questionado-sobre-gimenez-o-samu-parece-que-tambem-esta-sempre-nas-manchetes/18163058"]]},
+{dados:true,date:"2026-12-27",time:"04:03",tags:["gabri-veiga","froholdt","pablo-rosario","fcporto"],status:"Por confirmar",
+ title:"Médios do FC Porto já somam 18 golos, mais seis do que há um ano",
+ text:"Os médios do FC Porto marcaram 18 golos esta época, mais seis do que na mesma altura da temporada passada. Gabri Veiga tem 9 e Froholdt 6; os restantes médios somam 3, incluindo o golo da vitória de Pablo Rosario em Famalicão. Números do Dia de Jogo, ainda sem segunda fonte independente.",
+ barUnit:"golos",bars:[["Gabri Veiga",9],["Froholdt",6],["Outros médios",3]],
+ sources:[["Dia de Jogo","https://diadejogo.pt/noticias/medios-do-porto-ja-tem-18-golos-2026-12-27"]]},
 {dados:true,date:"2026-12-27",time:"12:30",tags:["william-gomes","fcporto"],status:"Por confirmar",
  title:"William Gomes procura quebrar o jejum frente a equipas insulares",
  text:"Em seis jogos contra equipas das ilhas desde que chegou ao FC Porto, em janeiro de 2025, William Gomes não marcou nem assistiu. Teve ainda duas queixas no tornozelo direito, em outubro frente ao Marítimo e em dezembro frente ao Santa Clara, e perdeu a titularidade para Pepê, Borja Sainz e Pietuszewski. O brasileiro, de 20 anos, pode ter nova oportunidade na receção ao Nacional, na segunda-feira. Os números vêm de um artigo do Notícias ao Minuto replicado pelo Portal dos Dragões, por isso ficam por confirmar de forma independente.",
