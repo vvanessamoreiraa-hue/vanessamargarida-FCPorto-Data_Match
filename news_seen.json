@@ -1,10 +1,7 @@
 {
- "last_run": "2026-12-27T21:30:00.000Z",
+ "last_run": "2026-12-27T22:30:00.000Z",
  "note": "22/12 ~16h30: sorteio Taça (Mafra) enviado.",
  "seen": [
-  "pesquisas 27/12 08h30: só temas já vistos (Samu/ingleses e renovação, Gimenez sem sinais de saída, Farioli mercado cirúrgico, regresso aos treinos; noticiasaominuto 3103939 Lucho/Villas-Boas alerta para derbi = opinião/secundário); fcporto.ws WebFetch exigiu aprovação, sem browser integrado; nada novo",
-  "pesquisas 27/12 09h30: só temas já vistos (record 'sem sinais sobre saída de Gimenez', treino aberto 1 jan, regresso aos treinos, mercado Farioli; FC Porto B/sócios ignorados); fcporto.ws WebFetch exigiu aprovação, sem browser integrado; nada novo",
-  "pesquisas 27/12 10h30: só temas já vistos (Samu/ingleses e renovação, Gimenez sem sinais de saída, regresso aos treinos, treino véspera de Natal, queixa CA/Farioli 20/12); fcporto.ws WebFetch exigiu aprovação, sem browser integrado; nada novo",
   "tema: Prpic emprestado ao Levante oficial 27/12 (fcporto.ws, ojogo 18163006, abola, record, superportistas, diadejogo) - enviado",
   "pesquisas 27/12 11h30: fcporto.ws WebFetch funcionou; restante já visto (cartões 24/12 = tema Dragões Diário já enviado)",
   "tema: William Gomes sem golos/assistências contra equipas insulares 27/12 (fcporto.ws, noticiasaominuto) - enviado",
@@ -17,6 +14,7 @@
   "pesquisas 27/12 18h30: todas as fontes lidas (ojogo 18163067 Hwang autógrafos não abriu, secundário); nova 1: onze provável Nacional (fcporto.ws); Vítor Pereira/André Franco ex-jogadores ignorados",
   "pesquisas 27/12 19h30: todas as fontes pesquisadas (fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas, geral); sem notícias novas (dérbi/janeiro e baixas Olival já publicados; Vítor Pereira ex-treinador ignorado); news_data.js do repo = página privada",
   "pesquisas 27/12 20h30: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral lidas; sem notícias novas (fcporto.pt 'Esta equipa nunca baixa os braços' não abriu e não foi possível identificar quem fala/equipa — provável Porto B; Farioli/Prpic/dérbi já publicados); news_data.js do repo = página privada",
-  "pesquisas 27/12 21h30: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; sem notícias novas (balanço 2026 Farioli 25/12 = Personalidade do Ano já publicada; 'ataque cresce' 24/12 sem números; Centro de Alto Rendimento = infraestrutura); news_data.js do repo = página privada"
+  "pesquisas 27/12 21h30: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; sem notícias novas (balanço 2026 Farioli 25/12 = Personalidade do Ano já publicada; 'ataque cresce' 24/12 sem números; Centro de Alto Rendimento = infraestrutura); news_data.js do repo = página privada",
+  "pesquisas 27/12 22h30: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; sem notícias novas (Farioli dérbi/Samu manchetes/Gimenez Taça já publicados; FC Porto B ignorado); news_data.js do repo = página privada"
  ]
 }
