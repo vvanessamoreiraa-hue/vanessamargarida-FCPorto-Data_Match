@@ -3,6 +3,11 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-27",time:"08:23",tags:["prpic","fcporto"],status:"Confirmada",
+ title:"Oficial: FC Porto empresta Prpic ao Levante, de Luís Castro",
+ text:"O central croata Dominik Prpic vai jogar no Levante, da LaLiga, por empréstimo de 2 de janeiro a 30 de junho de 2027. A taxa de empréstimo pode chegar aos 250 mil euros e o Levante paga o salário todo. Os espanhóis têm uma opção de compra, não obrigatória, de 7 M€ até 31 de maio, e o FC Porto fica com 50% da mais-valia de uma venda futura. Prpic somou só 91 minutos na equipa principal esta época.",
+ barUnit:"M€",bars:[["Opção de compra",7],["Taxa de empréstimo (máx.)",0.25]],
+ sources:[["Portal dos Dragões","https://www.fcporto.ws/fc-porto-empresta-dominik-prpic-ao-levante-ud/"],["O Jogo","https://www.ojogo.pt/futebol/artigo/fc-porto-empresta-prpic-ao-levante-com-opcao-de-compra-de-sete-milhoes-de-euros/18163006"],["A Bola","https://www.abola.pt/noticias/mercado-fc-porto-empresta-prpic-a-equipa-de-luis-castro-2026122708370503287"],["Record","https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/oficial-fc-porto-empresta-prpic-ao-levante"]]},
 {date:"2026-12-26",time:"16:23",tags:["farioli","vasco-sousa","gimenez","fcporto"],status:"Confirmada",
  title:"FC Porto prepara o Nacional; Farioli fala no domingo às 12h45",
  text:"O plantel voltou ao trabalho no Olival no sábado, depois da folga de Natal, e treina de novo no domingo. Farioli faz a antevisão no domingo, a partir das 12h45. O jogo com o Nacional, da 16.ª jornada, é na segunda-feira às 20h45, no Dragão. Vasco Sousa e Gimenez estavam condicionados no último treino antes do Natal.",
