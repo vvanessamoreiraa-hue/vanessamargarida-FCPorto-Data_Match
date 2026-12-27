@@ -3,6 +3,11 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{dados:true,date:"2026-12-27",time:"12:30",tags:["william-gomes","fcporto"],status:"Por confirmar",
+ title:"William Gomes procura quebrar o jejum frente a equipas insulares",
+ text:"Em seis jogos contra equipas das ilhas desde que chegou ao FC Porto, em janeiro de 2025, William Gomes não marcou nem assistiu. Teve ainda duas queixas no tornozelo direito, em outubro frente ao Marítimo e em dezembro frente ao Santa Clara, e perdeu a titularidade para Pepê, Borja Sainz e Pietuszewski. O brasileiro, de 20 anos, pode ter nova oportunidade na receção ao Nacional, na segunda-feira. Os números vêm de um artigo do Notícias ao Minuto replicado pelo Portal dos Dragões, por isso ficam por confirmar de forma independente.",
+ barUnit:"",bars:[["Jogos contra equipas insulares",6],["Golos",0],["Assistências",0]],
+ sources:[["Portal dos Dragões","https://www.fcporto.ws/fc-porto-william-gomes-procura-quebrar-jejum-frente-as-equipas-insulares-na-rececao-ao-nacional/"],["Notícias ao Minuto","https://www.noticiasaominuto.com/desporto/3105117/william-gomes-luta-contra-a-maldicao-das-ilhas-para-convencer-farioli"]]},
 {date:"2026-12-27",time:"08:23",tags:["prpic","fcporto"],status:"Confirmada",
  title:"Oficial: FC Porto empresta Prpic ao Levante, de Luís Castro",
  text:"O central croata Dominik Prpic vai jogar no Levante, da LaLiga, por empréstimo de 2 de janeiro a 30 de junho de 2027. A taxa de empréstimo pode chegar aos 250 mil euros e o Levante paga o salário todo. Os espanhóis têm uma opção de compra, não obrigatória, de 7 M€ até 31 de maio, e o FC Porto fica com 50% da mais-valia de uma venda futura. Prpic somou só 91 minutos na equipa principal esta época.",
