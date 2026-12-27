@@ -3,6 +3,15 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-26",time:"16:23",tags:["farioli","vasco-sousa","gimenez","fcporto"],status:"Confirmada",
+ title:"FC Porto prepara o Nacional; Farioli fala no domingo às 12h45",
+ text:"O plantel voltou ao trabalho no Olival no sábado, depois da folga de Natal, e treina de novo no domingo. Farioli faz a antevisão no domingo, a partir das 12h45. O jogo com o Nacional, da 16.ª jornada, é na segunda-feira às 20h45, no Dragão. Vasco Sousa e Gimenez estavam condicionados no último treino antes do Natal.",
+ sources:[["Portal dos Dragões","https://www.fcporto.ws/fc-porto-retoma-no-olival-a-preparacao-para-a-rececao-ao-cd-nacional/"],["O Jogo","https://www.ojogo.pt/futebol/artigo/dois-condicionados-no-ultimo-treino-do-fc-porto-antes-do-natal/18162451"]]},
+{dados:true,date:"2026-12-24",time:"10:15",tags:["farioli","fcporto"],status:"Confirmada",
+ title:"Farioli chega ao jogo 50 no campeonato com 85,7% de vitórias",
+ text:"A receção ao Nacional, na segunda-feira, 28 de dezembro, é o 50.º jogo de Farioli na Liga pelo FC Porto. Nos primeiros 49 ganhou 42, empatou cinco e perdeu dois. A Bola coloca estes números ao nível dos de Villas-Boas, Conceição e Mourinho.",
+ barUnit:"jogos",bars:[["Vitórias",42],["Empates",5],["Derrotas",2]],
+ sources:[["A Bola","https://www.abola.pt/noticias/fc-porto-dominio-na-liga-vale-entrada-a-farioli-em-galeria-de-notaveis-2026122316171004567"],["Superportistas","https://superportistas.pt/noticias/futebol/francesco-farioli-atinge-marca-de-50-jogos-na-liga-pelo-fc-porto-com-857-de-vitorias/"]]},
 {date:"2026-12-26",time:"13:48",tags:["gimenez", "fcporto"],status:"Por confirmar",
  title:"Gimenez: fala-se em saída em janeiro, mas FC Porto conta com ele",
  text:"A imprensa italiana admite que o empréstimo de Santiago Gimenez possa acabar em janeiro, com o Feyenoord apontado como destino. A Bola garante que a SAD só pensa na continuidade e O Jogo diz que o clube não recebeu qualquer informação nesse sentido. O avançado recupera de um problema no tornozelo esquerdo e leva 11 jogos, dois golos e uma assistência. Está cedido pelo Milan, com opção de compra de 18 M€.",
