@@ -3,6 +3,22 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-28",time:"23:23",tags:["gabri-veiga","samu","bednarek","fcporto"],status:"Opinião",
+ title:"Gabri Veiga fecha 2026: \"Do início ao fim, estivemos sempre no topo\" e pede melhor nas bolas paradas",
+ text:"Depois do 3-1 ao Nacional, o médio disse que a defesa a cinco do adversário dificultou a entrada, mas que o FC Porto começou bem. Admitiu que as bolas paradas defensivas têm de melhorar porque já custaram golos, negou cansaço, elogiou a evolução de Samu e prometeu ser ainda melhor em 2027. Disse que não vai ver o clássico de Lisboa e que festejará o aniversário da mulher em família.",
+ sources:[["Portal dos Dragões","https://www.fcporto.ws/gabri-veiga-valoriza-2026-do-inicio-ao-fim-estivemos-sempre-no-topo-que-e-onde-deve-estar-sempre-o-fc-porto/"]]},
+{date:"2026-12-28",time:"23:08",tags:["gabri-veiga","fcporto"],status:"Por confirmar",
+ title:"Gabri Veiga é eleito MVP da 16.ª jornada da Liga",
+ text:"O médio do FC Porto foi distinguido como MVP da jornada depois de duas assistências na vitória por 3-1 sobre o Nacional (para Samu e Bednarek). A distinção só foi encontrada no Portal dos Dragões; não consegui ainda confirmá-la numa segunda fonte.",
+ sources:[["Portal dos Dragões","https://www.fcporto.ws/gabri-veiga-do-fc-porto-e-eleito-mvp-da-16-a-jornada-da-liga-portugal/"]]},
+{date:"2026-12-28",time:"23:09",tags:["farioli","fcporto"],status:"Opinião",
+ title:"Farioli: \"sofremos oito golos em quatro jogos, é para analisar e reajustar\"",
+ text:"Depois do 3-1 ao Nacional, o treinador elogiou a maturidade e a qualidade do jogo, mas lembrou que metade dos oito golos sofridos nos últimos quatro jogos vieram de bolas paradas, algo que \"já não é uma das forças\" da equipa. Prevê um janeiro exigente (final four da Taça da Liga, Braga, Alverca, dois jogos da Champions e Taça de Portugal) e sublinhou as 43 vitórias nos primeiros 50 jogos de campeonato. Vai ver o Sporting-Benfica só para estudar adversários futuros.",
+ sources:[["A Bola","https://www.abola.pt/noticias/farioli-nao-gostou-de-tudo-sofremos-oito-golos-em-quatro-jogos-e-para-analisar-e-reajustar-2026122823095376221"],["O Jogo","https://www.ojogo.pt/futebol/artigo/farioli-apos-o-fc-porto-nacional-uma-das-nossas-forcas-neste-momento-ja-nao-esta-la/18163572"]]},
+{date:"2026-12-28",time:"23:05",tags:["samu","borja-sainz","bednarek","gabri-veiga","farioli","fcporto"],status:"Confirmada",
+ title:"FC Porto bate o Nacional por 3-1 e fecha 2026 na liderança isolada da Liga",
+ text:"Resultado final no Dragão (16.ª jornada): Samu abriu aos 12' após passe de Gabri Veiga, Njoya Abdel empatou aos 20' de cabeça após canto, Borja Sainz voltou a pôr o FC Porto na frente aos 33' e Bednarek fez o 3-1 de cabeça, no arranque da segunda parte, num livre de Gabri Veiga. Segundo o Portal dos Dragões, é a 15.ª vitória em 16 jornadas, com seis pontos de avanço sobre o Benfica e 13 sobre o Sporting. A crónica do Maisfutebol mostra o FC Porto em 1.º com 46 pontos.",
+ sources:[["Portal dos Dragões","https://www.fcporto.ws/fc-porto-bate-cd-nacional-por-3-1-e-fecha-2026-na-lideranca-isolada-da-liga/"],["Maisfutebol (crónica)","https://maisfutebol.iol.pt/liga/fc-porto/fc-porto-nacional-3-1-cronica"],["Renascença","https://rr.pt/bola-branca/noticia/porto/2026/12/28/fc-porto-fecha-2026-com-vitoria-por-3-1-sobre-o-nacional/499149/"]]},
 {date:"2026-12-28",time:"22:27",tags:["samu","borja-sainz","bednarek","fcporto"],status:"Confirmada",
  title:"FC Porto vence o Nacional por 3-1 a cerca de dez minutos do fim: Samu, Borja Sainz e Bednarek marcam",
  text:"No Dragão, o FC Porto adiantou-se com Samu (12'), sofreu o empate de Njoya Abdel de cabeça, aos 20', após canto de Miguel Baeza, e voltou a ficar à frente com Borja Sainz (33'). Bednarek fez o 3-1 aos 49'. À hora desta atualização o jogo ainda estava a decorrer, pelo que o resultado final está por fechar.",
