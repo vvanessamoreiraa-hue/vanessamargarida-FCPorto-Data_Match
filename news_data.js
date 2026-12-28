@@ -3,6 +3,10 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-28",time:"",tags:["william-gomes","bednarek","fcporto"],status:"Por confirmar",
+ title:"William Gomes pode voltar ao onze com o Nacional; Bednarek é dúvida",
+ text:"Segundo o Dia de Jogo, que cita o Maisfutebol, William Gomes deve regressar ao onze inicial no jogo desta segunda-feira (20h45, Dragão, 16.ª jornada), sendo a mudança mais provável de Farioli, e a titularidade de Bednarek está em dúvida, com possível poupança. Isto difere do onze do Portal dos Dragões (o mesmo de Famalicão), por isso fica por confirmar até à ficha de jogo, cerca de uma hora antes do apito.",
+ sources:[["Dia de Jogo","https://diadejogo.pt/noticias/william-gomes-apontado-ao-onze-do-fc-porto-2026-12-28"],["Portal dos Dragões","https://www.fcporto.ws/onze-provavel-fc-porto-cd-nacional-28-12-2026/"]]},
 {date:"2026-12-26",time:"12:49",tags:["froholdt","fcporto"],status:"Opinião",
  title:"Evanilson, antigo avançado do FC Porto, vê Froholdt com capacidade para a Premier League e acredita no bicampeonato",
  text:"Em entrevista a O Jogo, Evanilson, que jogou no FC Porto, elogiou a intensidade de Victor Froholdt e disse que ele cabe numa competição como a Premier League. Segundo o Portal dos Dragões, o antigo avançado acredita também que o FC Porto vai revalidar o título da Liga. É uma opinião de um ex-jogador, não é informação do clube.",
