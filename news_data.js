@@ -3,6 +3,10 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{dados:true,date:"2026-12-26",time:"",tags:["farioli","fcporto"],status:"Por confirmar",
+ title:"FC Porto leva 10 jogos sem perder em casa na Liga (266 dias) antes de receber o Nacional",
+ text:"Segundo A Bola, o FC Porto chega ao jogo com o Nacional com dez jogos consecutivos sem perder no Dragão para o campeonato, o que dá 266 dias sem derrotas diante do seu público. Desde que Farioli chegou, a equipa só não marcou num jogo (0-0 com o Benfica, a 5 de outubro) e mantém-se invicta nesse período. O Nacional ocupa o 11.º lugar. Uma vitória isola o FC Porto no topo no fim do ano e deixa o Benfica, que joga o dérbi no dia seguinte, pelo menos três pontos atrás. O Super Portistas repete os números a partir de A Bola, por isso a origem é uma só.",
+ sources:[["A Bola","https://www.abola.pt/noticias/fc-porto-quer-fechar-o-ano-em-beleza-na-fortaleza-azul-e-branca-2026122512030812095"],["Super Portistas","https://superportistas.pt/noticias/futebol/fc-porto-procura-fechar-o-ano-na-lideranca-isolada-frente-ao-nacional/"]]},
 {dados:true,date:"2026-12-24",time:"05:00",tags:["borja-sainz","fcporto"],status:"Por confirmar",
  title:"Borja Sainz marca de 67 em 67 minutos: 8 golos na Liga, mais rápido do que Pavlidis, Suárez e Prestianni",
  text:"Segundo o Record, Borja Sainz leva 8 golos na Liga Betclic ao fim de 15 jornadas, com uma média de um golo a cada 67,38 minutos. Pavlidis (Benfica) lidera os marcadores com 18, Suárez (Sporting) tem 9 e Prestianni (Benfica) 8, os mesmos que Sainz, além de Barbero (Arouca) e Koutsias (Famalicão). O Record diz que o avançado do FC Porto é mais eficaz por minuto do que os três, mas o artigo não mostra os minutos por golo dos outros. Estatística de uma só fonte, cruzada apenas com a tabela de marcadores do próprio Record.",
