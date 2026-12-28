@@ -3,6 +3,14 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-28",time:"17:50",tags:["farioli","fcporto"],status:"Confirmada",
+ title:"FC Porto mostra apoio a Farioli nas redes: «Passione. Coraggio. Cultura. MISTER»",
+ text:"Depois de o Conselho de Disciplina da FPF ter aberto o processo ao treinador, o clube publicou nas redes sociais uma fotografia de Farioli com a mensagem «Passione. Coraggio. Cultura. MISTER» (paixão, coragem, cultura, treinador). Numa reação anterior, em comunicado, o FC Porto tinha dito que «tudo fará para proteger o bom nome, a honra e a reputação de Francesco Farioli».",
+ sources:[["A Bola","https://www.abola.pt/noticias/fc-porto-transmite-apoio-a-farioli-apos-abertura-de-processo-disciplinar-2026122817500215407"],["Record","https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/caso-stranger-things-conselho-de-disciplina-instaurou-processo-disciplinar-a-francesco-farioli"]]},
+{date:"2026-12-28",time:"01:26",tags:["fcporto"],status:"Por confirmar",
+ title:"André Franco nega que Lewandowski lhe tenha falado do FC Porto",
+ text:"Em declarações a O Jogo, André Franco, jogador do Chicago Fire (colega de Lewandowski), desmentiu ter havido conversas com o avançado polaco sobre um alegado interesse do FC Porto: Lewandowski «nunca me falou do FC Porto». Não há confirmação de qualquer contacto atual do clube com o jogador; o tema continua a ser rumor.",
+ sources:[["O Jogo","https://www.ojogo.pt/futebol/artigo/lewandowski-como-na-playstation-nunca-me-falou-do-fc-porto/18163230"],["Portal dos Dragões","https://www.fcporto.ws/andre-franco-esclarece-lewandowski-nunca-lhe-falou-do-fc-porto/"],["Super Portistas","https://superportistas.pt/noticias/mercado/rumores/andre-franco-desmente-conversas-sobre-o-fc-porto-com-lewandowski/"]]},
 {date:"2026-12-28",time:"16:23",tags:["farioli","fcporto"],status:"Confirmada",
  title:"Conselho de Disciplina da FPF instaura processo disciplinar a Farioli",
  text:"O Conselho de Disciplina confirmou a abertura de um processo disciplinar ao treinador, na sequência da queixa do Conselho de Arbitragem sobre as declarações de Farioli acerca das arbitragens (as «coisas estranhas» após o jogo com o Estrela da Amadora e a contagem de 11 decisões erradas na primeira parte em Leiria, nove contra o FC Porto). As fontes consultadas não detalham o enquadramento regulamentar, prazos nem a possível sanção, por isso o desfecho está em aberto. O FC Porto já tinha prometido recorrer a todos os meios em defesa do treinador.",
