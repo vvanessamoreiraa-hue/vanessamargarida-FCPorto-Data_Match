@@ -3,6 +3,10 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-28",time:"12:53",tags:["gabri-veiga","fcporto"],status:"Opinião",
+ title:"AS destaca Gabri Veiga: \"a estrela espanhola do FC Porto\"",
+ text:"O jornal espanhol AS, citado pelo Portal dos Dragões, recorda o percurso do médio desde o Celta e o Al Ahli até ao FC Porto e diz que se tornou uma referência de liderança, com um retorno desportivo muito acima do esperado. Os números citados batem com a contratação oficial (contrato até 2030, cláusula de 65 M€) e com os 9 golos já publicados; o jornal junta 6 assistências nesta época. O elogio é a leitura do AS, não informação do clube.",
+ sources:[["Portal dos Dragões","https://www.fcporto.ws/as-destaca-gabri-veiga-a-estrela-espanhola-do-fc-porto/"],["Record (contrato e cláusula)","https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/oficial-gabri-veiga-e-reforco-do-fc-porto-ate-2030"]]},
 {date:"2026-12-28",time:"",tags:["william-gomes","bednarek","fcporto"],status:"Por confirmar",
  title:"William Gomes pode voltar ao onze com o Nacional; Bednarek é dúvida",
  text:"Segundo o Dia de Jogo, que cita o Maisfutebol, William Gomes deve regressar ao onze inicial no jogo desta segunda-feira (20h45, Dragão, 16.ª jornada), sendo a mudança mais provável de Farioli, e a titularidade de Bednarek está em dúvida, com possível poupança. Isto difere do onze do Portal dos Dragões (o mesmo de Famalicão), por isso fica por confirmar até à ficha de jogo, cerca de uma hora antes do apito.",
