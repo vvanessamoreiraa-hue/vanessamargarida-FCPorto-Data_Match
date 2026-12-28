@@ -3,6 +3,14 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-28",time:"19:54",tags:["diogo-costa","alberto-costa","kiwior","bednarek","zaidu","pablo-rosario","gabri-veiga","froholdt","pepe","samu","borja-sainz","gimenez","vasco-sousa","fcporto"],status:"Confirmada",
+ title:"Onze oficial do FC Porto: Farioli repete a equipa de Famalicão; Bednarek joga em risco de suspensão",
+ text:"Para o jogo com o Nacional (20h45, Dragão), Farioli manteve o onze de Famalicão: Diogo Costa; Alberto Costa, Bednarek, Kiwior e Zaidu; Pablo Rosario, Froholdt e Gabri Veiga; Pepê, Samu e Borja Sainz. Gimenez (tornozelo) e Vasco Sousa estão ausentes. Bednarek é titular apesar de estar em risco de suspensão para a 17.ª jornada, frente ao Braga. William fica fora do onze inicial.",
+ sources:[["Dia de Jogo","https://diadejogo.pt/noticias/farioli-repete-onze-para-fechar-2026-2026-12-28"],["Dia de Jogo (a que horas e onde ver)","https://diadejogo.pt/noticias/fc-porto-com-samu-e-pepe-na-rececao-ao-nacional-2026-12-28"]]},
+{dados:true,date:"2026-12-28",time:"11:23",tags:["fcporto"],status:"Confirmada",
+ title:"FC Porto ganha o último jogo do campeonato de cada ano desde 2010",
+ text:"Antes do Nacional, o Portal dos Dragões (texto também publicado por O Jogo) recorda que a última derrota do FC Porto no último jogo do ano na Liga foi a 20/12/2009, na Luz, frente ao Benfica; desde então vem vencendo sempre. Neste milénio, só houve três casos sem vitória nesse jogo, incluindo uma derrota no Nacional, na Madeira, em 2007.",
+ sources:[["Portal dos Dragões","https://www.fcporto.ws/reveillons-em-tons-de-azul-e-branco-fc-porto-tem-se-dado-bem-no-ultimo-jogo-do-ano/"],["O Jogo (título nas pesquisas)","https://www.ojogo.pt/futebol/artigo/reveillons-em-tons-de-azul-e-branco-fc-porto-tem-se-dado-bem-no-ultimo-jogo-do-ano/18163281"]]},
 {date:"2026-12-28",time:"18:59",tags:["fcporto"],status:"Confirmada",
  title:"FC Porto entra em campo com patch de homenagem a Pinto da Costa frente ao Nacional",
  text:"No jogo com o Nacional (20h45, 16.ª jornada), no dia em que Pinto da Costa faria 89 anos, os jogadores usam um patch alusivo ao antigo presidente. O clube divulgou nas redes a imagem da camisola com a frase «Uma homenagem. Um legado eterno».",
