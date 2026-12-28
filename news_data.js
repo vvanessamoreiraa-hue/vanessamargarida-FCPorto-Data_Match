@@ -3,6 +3,11 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{dados:true,date:"2026-12-27",time:"",tags:["fcporto"],status:"Por confirmar",
+ title:"Dragão tem a maior ocupação da Liga em 2026: 92% em média nos 16 jogos em casa",
+ text:"Segundo o Dia de Jogo, a partir de números de O Jogo e da Liga, o FC Porto encheu em média 92% do Dragão nos 16 jogos que fez em casa em 2026, com 46.134 espectadores por jogo. Segue-se o Sporting com 83% (43.538), o Benfica com 81% (55.170, o maior público médio, mas a conta inclui um jogo à porta fechada) e o Marítimo com 80%. A média da Liga é de 54% (11.941). Os dados cobrem os 298 jogos do campeonato este ano. Números de uma só origem (O Jogo).",
+ barUnit:"% de ocupação",bars:[["FC Porto",92],["Sporting",83],["Benfica",81],["Média da Liga",54]],
+ sources:[["Dia de Jogo","https://diadejogo.pt/noticias/dragao-e-o-estadio-mais-cheio-da-liga-em-2026-2026-12-27"],["O Jogo","https://www.ojogo.pt/futebol/artigo/taxa-de-ocupacao-nos-estadios-da-i-liga-assimetria-e-a-regra/18163069"]]},
 {dados:true,date:"2026-12-23",time:"",tags:["samu","fcporto"],status:"Por confirmar",
  title:"Samu já leva 19 golos em dezembros pelo FC Porto",
  text:"Segundo o Dia de Jogo, Samu soma 55 golos pelo FC Porto e 19 deles foram marcados em dezembro, em 13 jogos (12 vitórias e um empate). Nesta altura do ano já fez dois bis seguidos, de um total de seis bis no clube. Outros meses fortes são outubro (11 golos) e setembro (8). Marcou golos decisivos nos três últimos jogos (Estrela da Amadora, U. Leiria na Taça de Portugal e Famalicão). O artigo dá também 6 golos em 2024/25 e 8 em 2025/26, mas o valor desta época não bate certo com os 8 golos já publicados, por isso há uma incoerência por esclarecer. Números de uma só fonte, parecem contagem do próprio jornal.",
