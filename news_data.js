@@ -3,6 +3,15 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-28",time:"14:38",tags:["samu","fcporto"],status:"Por confirmar",
+ title:"TEAMtalk: Tottenham dá prioridade a Samu em janeiro; FC Porto quer manter o avançado",
+ text:"Segundo o TEAMtalk, citado pelo Portal dos Dragões, o Tottenham tem Samu como alvo prioritário para janeiro e teve observadores em vários jogos do FC Porto no último mês. Não há proposta formal nem negociações em curso e os londrinos têm alternativas (Roberto Fernández, Kroupi, Tresoldi, entre outros). A cláusula é de 100 M€ e o contrato vai até 2029. O FC Porto quer manter o jogador e prolongar o vínculo; Samu não força a saída, embora admita gostar da Premier League. O CaughtOffside já tinha apontado o Tottenham a 16/12; é rumor de mercado, sem confirmação oficial.",
+ bars:[["Cláusula",100]],barUnit:"M€",
+ sources:[["Portal dos Dragões (TEAMtalk)","https://www.fcporto.ws/teamtalk-tottenham-da-prioridade-a-samu-aghehowa-para-janeiro-e-fc-porto-quer-manter-o-avancado/"],["CaughtOffside (16/12)","https://www.caughtoffside.com/2026/12/16/tottenham-prepare-ambitious-transfer-move-for-22-year-old-champions-league-striker/"]]},
+{date:"2026-12-28",time:"14:23",tags:["farioli","fcporto"],status:"Confirmada",
+ title:"FC Porto abre 2027 com treino aberto no Dragão e segue para estágio em Tróia antes do clássico com o Benfica",
+ text:"A 1 de janeiro, às 10h30, a equipa treina no Dragão com entrada aberta aos adeptos e depois segue para Tróia, onde fica até 5 de janeiro, dia da meia-final da Taça da Liga com o Benfica. Na véspera, os adeptos podem ver os primeiros 15 minutos do treino em Tróia. A conferência de imprensa de antevisão será em Leiria (O Jogo). Se vencer, a equipa regressa ao Porto em vez de ficar em Tróia até à final.",
+ sources:[["O Jogo","https://www.ojogo.pt/futebol/artigo/fc-porto-realiza-estagio-em-troia-depois-do-treino-aberto-no-dragao/18163401"],["Dia de Jogo","https://diadejogo.pt/noticias/fc-porto-estagia-em-troia-antes-do-classico-2026-12-28"],["A Bola","https://www.abola.pt/noticias/fc-porto-faz-estagio-em-troia-antes-do-classico-com-o-benfica-2026122814202252253"],["Portal dos Dragões","https://www.fcporto.ws/fc-porto-arranca-2027-com-treino-aberto-no-dragao-e-estagio-em-troia/"]]},
 {date:"2026-12-28",time:"12:53",tags:["gabri-veiga","fcporto"],status:"Opinião",
  title:"AS destaca Gabri Veiga: \"a estrela espanhola do FC Porto\"",
  text:"O jornal espanhol AS, citado pelo Portal dos Dragões, recorda o percurso do médio desde o Celta e o Al Ahli até ao FC Porto e diz que se tornou uma referência de liderança, com um retorno desportivo muito acima do esperado. Os números citados batem com a contratação oficial (contrato até 2030, cláusula de 65 M€) e com os 9 golos já publicados; o jornal junta 6 assistências nesta época. O elogio é a leitura do AS, não informação do clube.",
