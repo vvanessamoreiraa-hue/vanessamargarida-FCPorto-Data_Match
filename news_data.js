@@ -3,6 +3,10 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-28",time:"18:59",tags:["fcporto"],status:"Confirmada",
+ title:"FC Porto entra em campo com patch de homenagem a Pinto da Costa frente ao Nacional",
+ text:"No jogo com o Nacional (20h45, 16.ª jornada), no dia em que Pinto da Costa faria 89 anos, os jogadores usam um patch alusivo ao antigo presidente. O clube divulgou nas redes a imagem da camisola com a frase «Uma homenagem. Um legado eterno».",
+ sources:[["A Bola","https://www.abola.pt/noticias/fc-porto-defronta-nacional-com-homenagem-a-pinto-da-costa-na-camisola-2026122818595938645"],["Portal dos Dragões","https://www.fcporto.ws/fc-porto-homenageia-pinto-da-costa-e-recorda-o-seu-legado-de-conquistas/"]]},
 {date:"2026-12-28",time:"17:50",tags:["farioli","fcporto"],status:"Confirmada",
  title:"FC Porto mostra apoio a Farioli nas redes: «Passione. Coraggio. Cultura. MISTER»",
  text:"Depois de o Conselho de Disciplina da FPF ter aberto o processo ao treinador, o clube publicou nas redes sociais uma fotografia de Farioli com a mensagem «Passione. Coraggio. Cultura. MISTER» (paixão, coragem, cultura, treinador). Numa reação anterior, em comunicado, o FC Porto tinha dito que «tudo fará para proteger o bom nome, a honra e a reputação de Francesco Farioli».",
