@@ -3,6 +3,11 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{dados:true,date:"2026-12-24",time:"11:58",tags:["gabri-veiga","borja-sainz","samu","froholdt","pablo-rosario","fcporto"],status:"Por confirmar",
+ title:"FC Porto já tem 16 marcadores em 25 jogos; Gabri Veiga e Borja Sainz lideram com 9",
+ text:"Segundo o Dia de Jogo, 16 jogadores do FC Porto já marcaram esta época, em 25 jogos. Gabri Veiga e Borja Sainz têm 9 golos cada, Samu 8 e Froholdt 6. O último a estrear-se foi Pablo Rosario, com o golo da vitória em Famalicão (3-4, confirmado pela crónica de A Bola), o terceiro dele pelo clube e ainda sem golos no Dragão. Oito jogadores de campo ainda não marcaram: Smalling, Prpic, Alberto Costa, Zaidu, Moura, Souza, Alan Varela e Gabriel Mec. Na Liga, a equipa leva 38 golos em 15 jornadas (33 há um ano) e 12 sofridos. Os totais são de todas as competições (o Record dá 8 golos a Sainz só na Liga). Números de uma só fonte.",
+ barUnit:"golos",bars:[["Gabri Veiga",9],["Borja Sainz",9],["Samu",8],["Froholdt",6]],
+ sources:[["Dia de Jogo","https://diadejogo.pt/noticias/fc-porto-ja-tem-16-marcadores-em-25-jogos-2026-12-24"],["A Bola (crónica Famalicão)","https://www.abola.pt/noticias/famalicao-fc-porto-3-4-igualar-este-dragao-sao-contas-de-outro-rosario-cronica-2026122123095563826"]]},
 {dados:true,date:"2026-12-26",time:"",tags:["farioli","fcporto"],status:"Por confirmar",
  title:"FC Porto leva 10 jogos sem perder em casa na Liga (266 dias) antes de receber o Nacional",
  text:"Segundo A Bola, o FC Porto chega ao jogo com o Nacional com dez jogos consecutivos sem perder no Dragão para o campeonato, o que dá 266 dias sem derrotas diante do seu público. Desde que Farioli chegou, a equipa só não marcou num jogo (0-0 com o Benfica, a 5 de outubro) e mantém-se invicta nesse período. O Nacional ocupa o 11.º lugar. Uma vitória isola o FC Porto no topo no fim do ano e deixa o Benfica, que joga o dérbi no dia seguinte, pelo menos três pontos atrás. O Super Portistas repete os números a partir de A Bola, por isso a origem é uma só.",
