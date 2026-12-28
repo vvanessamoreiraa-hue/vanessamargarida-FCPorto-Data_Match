@@ -3,6 +3,11 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{dados:true,date:"2026-12-24",time:"05:00",tags:["borja-sainz","fcporto"],status:"Por confirmar",
+ title:"Borja Sainz marca de 67 em 67 minutos: 8 golos na Liga, mais rápido do que Pavlidis, Suárez e Prestianni",
+ text:"Segundo o Record, Borja Sainz leva 8 golos na Liga Betclic ao fim de 15 jornadas, com uma média de um golo a cada 67,38 minutos. Pavlidis (Benfica) lidera os marcadores com 18, Suárez (Sporting) tem 9 e Prestianni (Benfica) 8, os mesmos que Sainz, além de Barbero (Arouca) e Koutsias (Famalicão). O Record diz que o avançado do FC Porto é mais eficaz por minuto do que os três, mas o artigo não mostra os minutos por golo dos outros. Estatística de uma só fonte, cruzada apenas com a tabela de marcadores do próprio Record.",
+ barUnit:"golos",bars:[["Pavlidis",18],["Suárez",9],["Borja Sainz",8],["Prestianni",8]],
+ sources:[["Record","https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/borja-sainz-acelera-contra-o-cronometro-e-ultrapassa-pavlidis-suarez-e-prestianni"],["Record (marcadores)","https://www.record.pt/resultados-e-classificacoes/ligas-nacionais/liga-portugal-betclic/marcadores"]]},
 {date:"2026-12-27",time:"15:25",tags:["diogo-costa","alberto-costa","kiwior","bednarek","zaidu","pablo-rosario","gabri-veiga","froholdt","pepe","samu","borja-sainz","gimenez","vasco-sousa","fcporto"],status:"Por confirmar",
  title:"Onze provável do FC Porto para o Nacional: o mesmo de Famalicão",
  text:"O Portal dos Dragões antecipa para o jogo de segunda-feira (20h45, Dragão, 16.ª jornada, Sport TV 1) o mesmo onze de Famalicão: Diogo Costa; Alberto Costa, Kiwior, Bednarek e Zaidu; Pablo Rosario, Gabri Veiga e Froholdt; Pepê, Samu e Borja Sainz. Vasco Sousa e Gimenez são apontados como dúvidas, com treino condicionado (A Bola fala em Gimenez fora por questão médica). Trata-se de uma estimativa automática do Portal dos Dragões: o onze oficial só é conhecido cerca de uma hora antes do jogo.",
