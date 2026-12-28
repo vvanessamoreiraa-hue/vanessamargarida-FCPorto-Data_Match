@@ -3,6 +3,10 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-26",time:"12:49",tags:["froholdt","fcporto"],status:"Opinião",
+ title:"Evanilson, antigo avançado do FC Porto, vê Froholdt com capacidade para a Premier League e acredita no bicampeonato",
+ text:"Em entrevista a O Jogo, Evanilson, que jogou no FC Porto, elogiou a intensidade de Victor Froholdt e disse que ele cabe numa competição como a Premier League. Segundo o Portal dos Dragões, o antigo avançado acredita também que o FC Porto vai revalidar o título da Liga. É uma opinião de um ex-jogador, não é informação do clube.",
+ sources:[["O Jogo","https://www.ojogo.pt/futebol/artigo/evanilson-froholdt-tem-muita-intensidade-de-certeza-que-cabe-numa-competicao-como-a-premier-league/18162805"],["Super Portistas","https://superportistas.pt/noticias/futebol/jogadores/evanilson-elogia-victor-froholdt-e-ve-capacidade-para-a-premier-league/"],["Portal dos Dragões","https://www.fcporto.ws/evanilson-acredita-fc-porto-bicampeao-da-primeira-liga-pelo-que-tenho-visto-nao-tenho-duvidas-disso/"]]},
 {dados:true,date:"2026-12-27",time:"",tags:["fcporto"],status:"Por confirmar",
  title:"Dragão tem a maior ocupação da Liga em 2026: 92% em média nos 16 jogos em casa",
  text:"Segundo o Dia de Jogo, a partir de números de O Jogo e da Liga, o FC Porto encheu em média 92% do Dragão nos 16 jogos que fez em casa em 2026, com 46.134 espectadores por jogo. Segue-se o Sporting com 83% (43.538), o Benfica com 81% (55.170, o maior público médio, mas a conta inclui um jogo à porta fechada) e o Marítimo com 80%. A média da Liga é de 54% (11.941). Os dados cobrem os 298 jogos do campeonato este ano. Números de uma só origem (O Jogo).",
