@@ -3,6 +3,10 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-28",time:"21:01",tags:["samu","fcporto"],status:"Confirmada",
+ title:"Samu abre o marcador frente ao Nacional aos 12 minutos (1-0)",
+ text:"No Dragão, na 16.ª jornada, o FC Porto adiantou-se com um golo de Samu aos 12 minutos. À hora desta atualização o jogo ainda estava a decorrer (primeira parte), por isso o resultado final está por fechar.",
+ sources:[["Dia de Jogo (crónica em atualização)","https://diadejogo.pt/noticias/cronica-fc-porto-nacional-2026-12-28"],["Observador (direto)","https://observador.pt/liveblogs/fc-porto-nacional-dragoes-procuram-reforcar-vantagem-na-liga-antes-do-derbi-na-luz/"]]},
 {date:"2026-12-28",time:"19:54",tags:["diogo-costa","alberto-costa","kiwior","bednarek","zaidu","pablo-rosario","gabri-veiga","froholdt","pepe","samu","borja-sainz","gimenez","vasco-sousa","fcporto"],status:"Confirmada",
  title:"Onze oficial do FC Porto: Farioli repete a equipa de Famalicão; Bednarek joga em risco de suspensão",
  text:"Para o jogo com o Nacional (20h45, Dragão), Farioli manteve o onze de Famalicão: Diogo Costa; Alberto Costa, Bednarek, Kiwior e Zaidu; Pablo Rosario, Froholdt e Gabri Veiga; Pepê, Samu e Borja Sainz. Gimenez (tornozelo) e Vasco Sousa estão ausentes. Bednarek é titular apesar de estar em risco de suspensão para a 17.ª jornada, frente ao Braga. William fica fora do onze inicial.",
