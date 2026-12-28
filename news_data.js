@@ -3,6 +3,11 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{dados:true,date:"2026-12-23",time:"",tags:["samu","fcporto"],status:"Por confirmar",
+ title:"Samu já leva 19 golos em dezembros pelo FC Porto",
+ text:"Segundo o Dia de Jogo, Samu soma 55 golos pelo FC Porto e 19 deles foram marcados em dezembro, em 13 jogos (12 vitórias e um empate). Nesta altura do ano já fez dois bis seguidos, de um total de seis bis no clube. Outros meses fortes são outubro (11 golos) e setembro (8). Marcou golos decisivos nos três últimos jogos (Estrela da Amadora, U. Leiria na Taça de Portugal e Famalicão). O artigo dá também 6 golos em 2024/25 e 8 em 2025/26, mas o valor desta época não bate certo com os 8 golos já publicados, por isso há uma incoerência por esclarecer. Números de uma só fonte, parecem contagem do próprio jornal.",
+ barUnit:"golos",bars:[["Dezembro",19],["Outubro",11],["Setembro",8]],
+ sources:[["Dia de Jogo","https://diadejogo.pt/noticias/samu-ja-leva-19-golos-em-dezembro-pelo-fc-porto-2026-12-23"]]},
 {dados:true,date:"2026-12-24",time:"11:58",tags:["gabri-veiga","borja-sainz","samu","froholdt","pablo-rosario","fcporto"],status:"Por confirmar",
  title:"FC Porto já tem 16 marcadores em 25 jogos; Gabri Veiga e Borja Sainz lideram com 9",
  text:"Segundo o Dia de Jogo, 16 jogadores do FC Porto já marcaram esta época, em 25 jogos. Gabri Veiga e Borja Sainz têm 9 golos cada, Samu 8 e Froholdt 6. O último a estrear-se foi Pablo Rosario, com o golo da vitória em Famalicão (3-4, confirmado pela crónica de A Bola), o terceiro dele pelo clube e ainda sem golos no Dragão. Oito jogadores de campo ainda não marcaram: Smalling, Prpic, Alberto Costa, Zaidu, Moura, Souza, Alan Varela e Gabriel Mec. Na Liga, a equipa leva 38 golos em 15 jornadas (33 há um ano) e 12 sofridos. Os totais são de todas as competições (o Record dá 8 golos a Sainz só na Liga). Números de uma só fonte.",
