@@ -1,8 +1,7 @@
 {
- "last_run": "2026-12-29T07:25:00.000Z",
+ "last_run": "2026-12-29T08:30:00.000Z",
  "note": "22/12 ~16h30: sorteio Taça (Mafra) enviado.",
  "seen": [
-  "pesquisas 28/12 23h30: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; novas 4: resultado final 3-1 (fcporto.ws, Maisfutebol, Renascença), Farioli pós-jogo (A Bola), Gabri MVP (so fcporto.ws, por confirmar), Gabri declarações; O Jogo e Renascença não abriram; zerozero não consultado",
   "pesquisas 29/12 00h25: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; sem notícias novas (clássico/Tróia, Gabri não vê clássico, mercado, processo Farioli já publicados; bilhetes e ex-jogador ignorados); zerozero não consultado; news_data.js repo = página privada (sha 8b8799a7)",
   "pesquisas 29/12 01h30: todas pesquisadas; nova 1: Farioli dedica 3-1 a Pinto da Costa (fcporto.ws 00h08, A Bola video); bilhetes Benfica ignorados; zerozero nao consultado",
   "pesquisas 29/12 02h30: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; sem notícias novas (declarações Farioli pós-Nacional já publicadas, mercado/Prpic já publicados, Conceição jantar Pinto da Costa e bilhetes ignorados); zerozero não consultado; página privada = repo (sha da84cb...)",
@@ -10,6 +9,7 @@
   "pesquisas 29/12 04h25: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; sem notícias novas (antevisão Farioli 27/12 já publicada, imprensa espanhola Gabri já coberta, vídeos A Bola e João Henriques ignorados/já vistos, bilhetes ignorados); zerozero não consultado; página privada = repo (69237 bytes)",
   "pesquisas 29/12 05h30: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas, geral e zerozero pesquisadas; nada novo (Tróia, Prpic, Farioli pós-jogo, Samu/Premier já publicados; bilhetes ignorados); página privada já igual ao repositório",
   "pesquisas 29/12 06h30: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; nada novo (Rog ex-jogador ignorado; resto já publicado); zerozero não consultado; página privada = repo (69237 bytes)",
-  "pesquisas 29/12 07h25: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; nada novo (antevisão 27/12, mercado, bilhetes ignorados; resto já publicado); zerozero não consultado; página privada = repo (69237 bytes)"
+  "pesquisas 29/12 07h25: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; nada novo (antevisão 27/12, mercado, bilhetes ignorados; resto já publicado); zerozero não consultado; página privada = repo (69237 bytes)",
+  "pesquisas 29/12 08h25: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; nada novo (AS/Gabri, antevisão 27/12, vídeos A Bola com declarações Farioli já publicados; Rog/ex-jogador, bilhetes ignorados); zerozero não consultado; página privada = repo (69237 bytes)"
  ]
 }
