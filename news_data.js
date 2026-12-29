@@ -3,6 +3,10 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-29",time:"",tags:["fcporto"],status:"Opinião",
+ title:"Pedro Henriques dá 8 à arbitragem de João Pinheiro no FC Porto-Nacional: golos válidos e sem penálti no fim",
+ text:"Na análise ao jogo (A Bola, citada pelo Superportistas), o especialista em arbitragem Pedro Henriques considera corretos os golos validados no 3-1 ao Nacional e entende que não houve penálti no lance dos 90+2, em que a bola bateu no braço de Bednarek encolhido junto ao corpo. A única crítica foi à gestão do tempo de compensação em cada parte. É uma opinião de comentador, não uma decisão oficial.",
+ sources:[["Superportistas","https://superportistas.pt/noticias/futebol/arbitragem-do-fc-porto-nacional-sem-casos-nos-golos-nem-penalti-no-fim-avalia-pedro-henriques/"]]},
 {date:"2026-12-29",time:"",tags:["samu","fcporto"],status:"Por confirmar",
  title:"Samu: FC Porto terá oferecido renovação até 2031; O Jogo vê no beijo ao emblema um sinal de que fica",
  text:"O jornalista italiano Nicolo Schira avançou, via X (citado pelo Inside Futbol a 28/12), que o FC Porto propôs ao avançado um prolongamento do contrato até 2031 para travar o interesse do Tottenham. Não há confirmação do clube. O Jogo escreve que o beijo no emblema após o golo ao Nacional é \"o sinal de que fica\" (leitura do jornal, não declaração do jogador). Entretanto, o TEAMtalk (via TheHardTackle, 29/12) diz que o interesse dos Spurs vai intensificar-se nas próximas semanas; a cláusula é de 100 M€ e o jogador mantém-se comprometido com o FC Porto. É rumor de mercado: sem proposta formal conhecida.",
