@@ -3,6 +3,10 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-29",time:"12:18",tags:["samu","gabri-veiga","borja-sainz","fcporto"],status:"Opinião",
+ title:"Imprensa espanhola (AS) atribui o arranque do FC Porto a três espanhóis: Samu, Gabri Veiga e Borja Sainz",
+ text:"O Portal dos Dragões resume um texto do jornal espanhol AS, assinado por Juan Lopesino, que sublinha as 15 vitórias e um empate em 16 jornadas e dá grande parte do mérito a Samu, Gabri Veiga e Borja Sainz. Números citados: Samu com seis golos nos últimos quatro jogos, Sainz com seis golos e uma assistência nos últimos seis, Veiga com três assistências nos últimos dois jogos de campeonato. É leitura da imprensa espanhola, não facto oficial; só foi possível confirmar o resumo numa fonte portuguesa.",
+ sources:[["Portal dos Dragões","https://www.fcporto.ws/imprensa-espanhola-destaca-registo-avassalador-do-fc-porto-grande-parte-do-merito-cabe-a-tres-espanhois-samu-veiga-e-borja-sainz/"]]},
 {date:"2026-12-29",time:"17:38",tags:["diogo-costa","fcporto"],status:"Opinião",
  title:"Diogo Costa agradece o apoio dos adeptos em 2026 e recorda Pinto da Costa como \"eterno Presidente\"",
  text:"Depois do 3-1 ao Nacional, o capitão e guarda-redes deixou uma mensagem nas redes sociais (A Bola, repetida pelo Superportistas): agradece o apoio dos adeptos ao longo de 2026, sublinha a importância de fechar o ano a vencer em casa, presta homenagem a Jorge Nuno Pinto da Costa e deseja um 2027 com mais alegrias. São palavras do jogador, não factos oficiais.",
