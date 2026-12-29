@@ -3,6 +3,10 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-29",time:"14:18",tags:["farioli","fcporto"],status:"Opinião",
+ title:"Farioli: \"No dia 1 de janeiro voltamos diante dos adeptos para ter gasolina no tanque\"",
+ text:"Em declarações ao final do jogo com o Nacional (O Jogo, replicado pelo Portal dos Dragões), o treinador explica que a folga e o regresso a 1 de janeiro, com treino aberto aos adeptos, servem para recuperar energia perante um janeiro muito exigente: Final Four da Taça da Liga, jogos com Braga e Alverca, Liga dos Campeões e Taça de Portugal. Pede \"o melhor de todos\" e diz que vai ver o dérbi para analisar adversários futuros, com respeito pelos outros clubes, que podem reforçar-se no mercado. São declarações do treinador, não factos oficiais.",
+ sources:[["O Jogo","https://www.ojogo.pt/futebol/artigo/farioli-no-dia-1-de-janeiro-voltamos-diante-dos-adeptos-para-ter-gasolina-no-tanque/18163573"],["Portal dos Dragões","https://www.fcporto.ws/no-dia-1-de-janeiro-voltamos-diante-dos-adeptos-para-ter-gasolina-no-tanque/"]]},
 {date:"2026-12-29",time:"",tags:["fcporto"],status:"Opinião",
  title:"Pedro Henriques dá 8 à arbitragem de João Pinheiro no FC Porto-Nacional: golos válidos e sem penálti no fim",
  text:"Na análise ao jogo (A Bola, citada pelo Superportistas), o especialista em arbitragem Pedro Henriques considera corretos os golos validados no 3-1 ao Nacional e entende que não houve penálti no lance dos 90+2, em que a bola bateu no braço de Bednarek encolhido junto ao corpo. A única crítica foi à gestão do tempo de compensação em cada parte. É uma opinião de comentador, não uma decisão oficial.",
