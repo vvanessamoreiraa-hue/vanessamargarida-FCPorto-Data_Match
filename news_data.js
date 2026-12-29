@@ -3,6 +3,10 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-29",time:"",tags:["samu","fcporto"],status:"Por confirmar",
+ title:"Samu: FC Porto terá oferecido renovação até 2031; O Jogo vê no beijo ao emblema um sinal de que fica",
+ text:"O jornalista italiano Nicolo Schira avançou, via X (citado pelo Inside Futbol a 28/12), que o FC Porto propôs ao avançado um prolongamento do contrato até 2031 para travar o interesse do Tottenham. Não há confirmação do clube. O Jogo escreve que o beijo no emblema após o golo ao Nacional é \"o sinal de que fica\" (leitura do jornal, não declaração do jogador). Entretanto, o TEAMtalk (via TheHardTackle, 29/12) diz que o interesse dos Spurs vai intensificar-se nas próximas semanas; a cláusula é de 100 M€ e o jogador mantém-se comprometido com o FC Porto. É rumor de mercado: sem proposta formal conhecida.",
+ sources:[["Inside Futbol (Schira)","https://insidefutbol.com/2026/12/28/fc-porto-pushing-to-keep-hold-of-tottenham-hotspur-target/736550/"],["TheHardTackle (TEAMtalk)","https://thehardtackle.com/transfer-news/2026/12/29/tottenham-set-to-intensify-efforts-to-sign-samu-aghehowa/"],["O Jogo","https://www.ojogo.pt/futebol/artigo/samu-o-beijo-no-emblema-e-o-sinal-de-que-fica/18163721"]]},
 {date:"2026-12-29",time:"",tags:["farioli","fcporto"],status:"Confirmada",dados:true,
  title:"Farioli supera Conceição: 43 vitórias nos primeiros 50 jogos de campeonato no FC Porto",
  text:"Com o 3-1 ao Nacional, Farioli chegou às 43 vitórias em 50 jogos da Liga (86%), mais uma do que Sérgio Conceição nas mesmas 50 partidas (42). Siska, Artur Jorge, Robson e Eriksson ficaram-se pelas 40. Em 16 jornadas o FC Porto soma 46 pontos, o mesmo que há um ano, mas com 41 golos marcados (mais seis) e 13 sofridos (mais oito).",
@@ -13,8 +17,8 @@ window.NEWS = [
  sources:[["Dia de Jogo","https://diadejogo.pt/noticias/bednarek-toca-146-vezes-na-bola-e-bate-maximo-da-liga-2026-12-29"]]},
 {date:"2026-12-29",time:"",tags:["borja-sainz","fcporto"],status:"Por confirmar",dados:true,
  title:"Borja Sainz parte para o segundo lugar dos marcadores com nove golos em 588 minutos",
- text:"Com o golo ao Nacional, o avançado soma nove golos e duas assistências em 588 minutos na Liga e partilha o segundo lugar da lista de marcadores com Luis Suarez, segundo o Portal dos Dragões. Dado só encontrado nesta fonte.",
- sources:[["Portal dos Dragões","https://www.fcporto.ws/borja-sainz-decide-pelo-fc-porto-e-chega-ao-segundo-lugar-dos-marcadores-com-nove-golos-em-apenas-588-minutos/"]]},
+ text:"Com o golo ao Nacional, o avançado soma nove golos e duas assistências em 588 minutos na Liga e partilha o segundo lugar da lista de marcadores com Luis Suarez, segundo o Portal dos Dragões. Atenção: A Bola, nas \"contas do golo\", fala em nove golos em 617 minutos (um golo a cada 68,6 minutos, contra 69,2 de Pavlidis, que tem 18 golos em 1.246 minutos); os minutos diferem entre fontes, os nove golos coincidem.",
+ sources:[["A Bola","https://www.abola.pt/noticias/as-contas-do-golo-borja-sainz-supera-pavlidis-2026122910514432481"],["Portal dos Dragões","https://www.fcporto.ws/borja-sainz-decide-pelo-fc-porto-e-chega-ao-segundo-lugar-dos-marcadores-com-nove-golos-em-apenas-588-minutos/"]]},
 {date:"2026-12-29",time:"10:28",tags:["farioli","fcporto"],status:"Por confirmar",
  title:"Farioli dá três dias de folga ao plantel depois do 3-1 ao Nacional",
  text:"Segundo A Bola, o treinador concedeu folga de terça a quinta-feira (29 a 31 de dezembro) aos jogadores como \"prenda\" pela vitória. O regresso ao trabalho é a 1 de janeiro, às 10h30, com treino aberto no Dragão (já noticiado), e a equipa segue de tarde para Tróia, onde estagia antes da meia-final da Taça da Liga com o Benfica, a 5 de janeiro. O Portal dos Dragões confirma que houve folga ao plantel e treino aberto no regresso, mas sem indicar os dias; o número exato (três) e as datas só constam n'A Bola.",
