@@ -3,6 +3,18 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-29",time:"",tags:["farioli","fcporto"],status:"Confirmada",dados:true,
+ title:"Farioli supera Conceição: 43 vitórias nos primeiros 50 jogos de campeonato no FC Porto",
+ text:"Com o 3-1 ao Nacional, Farioli chegou às 43 vitórias em 50 jogos da Liga (86%), mais uma do que Sérgio Conceição nas mesmas 50 partidas (42). Siska, Artur Jorge, Robson e Eriksson ficaram-se pelas 40. Em 16 jornadas o FC Porto soma 46 pontos, o mesmo que há um ano, mas com 41 golos marcados (mais seis) e 13 sofridos (mais oito).",
+ sources:[["Dia de Jogo","https://diadejogo.pt/noticias/farioli-supera-conceicao-43-vitorias-em-50-jogos-2026-12-29"],["Superportistas","https://superportistas.pt/noticias/videos/reels/farioli-atinge-43-vitorias-em-50-jogos-e-estabelece-recorde-na-liga/"]]},
+{date:"2026-12-29",time:"",tags:["bednarek","fcporto"],status:"Por confirmar",dados:true,
+ title:"Bednarek toca 146 vezes na bola e bate o máximo da Liga num jogo",
+ text:"Segundo o Dia de Jogo, o central teve 146 ações com bola no 3-1 ao Nacional, novo máximo do campeonato, e mais de 120 passes certos, também inédito. A equipa somou 803 ações e 529 passes certos em 608 tentados, os valores mais altos do FC Porto nesta edição. Bednarek marcou de cabeça o 3-1 (terceiro golo da época) e, como saiu sem cartão, pode jogar em Braga a 10 de janeiro. Números só encontrados nesta fonte.",
+ sources:[["Dia de Jogo","https://diadejogo.pt/noticias/bednarek-toca-146-vezes-na-bola-e-bate-maximo-da-liga-2026-12-29"]]},
+{date:"2026-12-29",time:"",tags:["borja-sainz","fcporto"],status:"Por confirmar",dados:true,
+ title:"Borja Sainz parte para o segundo lugar dos marcadores com nove golos em 588 minutos",
+ text:"Com o golo ao Nacional, o avançado soma nove golos e duas assistências em 588 minutos na Liga e partilha o segundo lugar da lista de marcadores com Luis Suarez, segundo o Portal dos Dragões. Dado só encontrado nesta fonte.",
+ sources:[["Portal dos Dragões","https://www.fcporto.ws/borja-sainz-decide-pelo-fc-porto-e-chega-ao-segundo-lugar-dos-marcadores-com-nove-golos-em-apenas-588-minutos/"]]},
 {date:"2026-12-29",time:"10:28",tags:["farioli","fcporto"],status:"Por confirmar",
  title:"Farioli dá três dias de folga ao plantel depois do 3-1 ao Nacional",
  text:"Segundo A Bola, o treinador concedeu folga de terça a quinta-feira (29 a 31 de dezembro) aos jogadores como \"prenda\" pela vitória. O regresso ao trabalho é a 1 de janeiro, às 10h30, com treino aberto no Dragão (já noticiado), e a equipa segue de tarde para Tróia, onde estagia antes da meia-final da Taça da Liga com o Benfica, a 5 de janeiro. O Portal dos Dragões confirma que houve folga ao plantel e treino aberto no regresso, mas sem indicar os dias; o número exato (três) e as datas só constam n'A Bola.",
