@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-29T10:25:00.000Z",
+ "last_run": "2026-12-29T11:25:00.000Z",
  "note": "22/12 ~16h30: sorteio Taça (Mafra) enviado.",
  "seen": [
   "pesquisas 29/12 00h25: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; sem notícias novas (clássico/Tróia, Gabri não vê clássico, mercado, processo Farioli já publicados; bilhetes e ex-jogador ignorados); zerozero não consultado; news_data.js repo = página privada (sha 8b8799a7)",
@@ -12,6 +12,7 @@
   "pesquisas 29/12 07h25: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; nada novo (antevisão 27/12, mercado, bilhetes ignorados; resto já publicado); zerozero não consultado; página privada = repo (69237 bytes)",
   "pesquisas 29/12 08h25: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; nada novo (AS/Gabri, antevisão 27/12, vídeos A Bola com declarações Farioli já publicados; Rog/ex-jogador, bilhetes ignorados); zerozero não consultado; página privada = repo (69237 bytes)",
   "pesquisas 29/12 09h25: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; nada novo (antevisão 27/12, Gattuso/vídeos A Bola, bilhetes, ex-jogador ignorados ou já publicados); zerozero não consultado; página privada = repo (69237 bytes)",
-  "pesquisas 29/12 10h25: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; nada novo (antevisão 27/12, mercado Samu/ingleses, vídeos A Bola, bilhetes, ex-jogador ignorados ou já publicados); ojogo.pt falhou ao abrir artigo (título/excerto usados); zerozero não consultado; página privada = repo (sha da8a78d1)"
+  "pesquisas 29/12 10h25: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; nada novo (antevisão 27/12, mercado Samu/ingleses, vídeos A Bola, bilhetes, ex-jogador ignorados ou já publicados); ojogo.pt falhou ao abrir artigo (título/excerto usados); zerozero não consultado; página privada = repo (sha da8a78d1)",
+  "pesquisas 29/12 11h25: todas pesquisadas; nova 1: folga de 3 dias (A Bola, so uma fonte, Por confirmar); sapo/Gattuso/Rog/Conceicao/bilhetes ignorados ou ja publicados; zerozero nao consultado"
  ]
 }

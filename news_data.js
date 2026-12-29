@@ -3,6 +3,10 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-29",time:"10:28",tags:["farioli","fcporto"],status:"Por confirmar",
+ title:"Farioli dá três dias de folga ao plantel depois do 3-1 ao Nacional",
+ text:"Segundo A Bola, o treinador concedeu folga de terça a quinta-feira (29 a 31 de dezembro) aos jogadores como \"prenda\" pela vitória. O regresso ao trabalho é a 1 de janeiro, às 10h30, com treino aberto no Dragão (já noticiado), e a equipa segue de tarde para Tróia, onde estagia antes da meia-final da Taça da Liga com o Benfica, a 5 de janeiro. A folga só foi encontrada n'A Bola; não consegui ainda confirmá-la numa segunda fonte.",
+ sources:[["A Bola","https://www.abola.pt/noticias/fc-porto-farioli-da-prenda-aos-jogadores-apos-vitoria-sobre-o-nacional-2026122910280336898"],["Portal dos Dragões","https://www.fcporto.ws/fc-porto-arranca-2027-com-treino-aberto-no-dragao-e-estagio-em-troia/"]]},
 {date:"2026-12-29",time:"00:08",tags:["farioli","borja-sainz","samu","fcporto"],status:"Opinião",
  title:"Farioli dedica o 3-1 ao Nacional à memória de Pinto da Costa: \"esta vitória foi em sua memória\"",
  text:"No dia em que Pinto da Costa faria 89 anos, o treinador dedicou o triunfo ao antigo presidente. Atribuiu aos jogadores os 50 jogos de campeonato e o recorde de vitórias, elogiou Borja Sainz tanto a titular como a suplente e brincou com os seis golos de Samu em dezembro (\"que mantenha a árvore de Natal montada\"). Recusou comentar o processo disciplinar da FPF, agradecendo o apoio do clube, e disse que vê o Benfica-Sporting para estudar futuros adversários. A Bola destaca ainda o que disse sobre Gattuso e a Lazio.",
