@@ -3,6 +3,10 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-29",time:"17:38",tags:["diogo-costa","fcporto"],status:"Opinião",
+ title:"Diogo Costa agradece o apoio dos adeptos em 2026 e recorda Pinto da Costa como \"eterno Presidente\"",
+ text:"Depois do 3-1 ao Nacional, o capitão e guarda-redes deixou uma mensagem nas redes sociais (A Bola, repetida pelo Superportistas): agradece o apoio dos adeptos ao longo de 2026, sublinha a importância de fechar o ano a vencer em casa, presta homenagem a Jorge Nuno Pinto da Costa e deseja um 2027 com mais alegrias. São palavras do jogador, não factos oficiais.",
+ sources:[["A Bola","https://www.abola.pt/noticias/fc-porto-diogo-costa-deixa-mensagem-ao-universo-azul-e-branco-2026122917381057269"],["Superportistas","https://superportistas.pt/noticias/futebol/jogadores/diogo-costa-agradece-apoio-dos-adeptos-e-recorda-jorge-nuno-pinto-da-costa/"]]},
 {date:"2026-12-29",time:"14:18",tags:["farioli","fcporto"],status:"Opinião",
  title:"Farioli: \"No dia 1 de janeiro voltamos diante dos adeptos para ter gasolina no tanque\"",
  text:"Em declarações ao final do jogo com o Nacional (O Jogo, replicado pelo Portal dos Dragões), o treinador explica que a folga e o regresso a 1 de janeiro, com treino aberto aos adeptos, servem para recuperar energia perante um janeiro muito exigente: Final Four da Taça da Liga, jogos com Braga e Alverca, Liga dos Campeões e Taça de Portugal. Pede \"o melhor de todos\" e diz que vai ver o dérbi para analisar adversários futuros, com respeito pelos outros clubes, que podem reforçar-se no mercado. São declarações do treinador, não factos oficiais.",
