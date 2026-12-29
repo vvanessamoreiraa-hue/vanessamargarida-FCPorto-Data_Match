@@ -3,6 +3,10 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-29",time:"00:08",tags:["farioli","borja-sainz","samu","fcporto"],status:"Opinião",
+ title:"Farioli dedica o 3-1 ao Nacional à memória de Pinto da Costa: \"esta vitória foi em sua memória\"",
+ text:"No dia em que Pinto da Costa faria 89 anos, o treinador dedicou o triunfo ao antigo presidente. Atribuiu aos jogadores os 50 jogos de campeonato e o recorde de vitórias, elogiou Borja Sainz tanto a titular como a suplente e brincou com os seis golos de Samu em dezembro (\"que mantenha a árvore de Natal montada\"). Recusou comentar o processo disciplinar da FPF, agradecendo o apoio do clube, e disse que vê o Benfica-Sporting para estudar futuros adversários. A Bola destaca ainda o que disse sobre Gattuso e a Lazio.",
+ sources:[["Portal dos Dragões","https://www.fcporto.ws/francesco-farioli-dedica-vitoria-do-fc-porto-a-pinto-da-costa-foi-positivo-ganhar-e-fechar-o-ano-com-uma-vitoria/"],["A Bola","https://www.abola.pt/video/este-fc-porto-representa-farioli-que-falou-de-gattuso-2026122900444608537"]]},
 {date:"2026-12-28",time:"23:23",tags:["gabri-veiga","samu","bednarek","fcporto"],status:"Opinião",
  title:"Gabri Veiga fecha 2026: \"Do início ao fim, estivemos sempre no topo\" e pede melhor nas bolas paradas",
  text:"Depois do 3-1 ao Nacional, o médio disse que a defesa a cinco do adversário dificultou a entrada, mas que o FC Porto começou bem. Admitiu que as bolas paradas defensivas têm de melhorar porque já custaram golos, negou cansaço, elogiou a evolução de Samu e prometeu ser ainda melhor em 2027. Disse que não vai ver o clássico de Lisboa e que festejará o aniversário da mulher em família.",
