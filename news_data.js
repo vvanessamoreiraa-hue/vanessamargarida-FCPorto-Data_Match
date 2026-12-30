@@ -3,6 +3,10 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-30",time:"02:20",tags:["gimenez","farioli","fcporto"],status:"Confirmada",
+ title:"Gimenez furou a folga e foi ao Olival acelerar a recuperação; Farioli quer-o na meia-final com o Benfica",
+ text:"O avançado, que está fora desde a lesão no tornozelo esquerdo sofrida no 2-2 com o Santa Clara (5 de dezembro), apareceu no Olival no primeiro dia de folga concedido por Farioli e já faz trabalho no relvado. O Record e o Dia de Jogo apontam o regresso à meia-final da Taça da Liga com o Benfica, a 5 de janeiro, em Leiria, mas é uma expectativa do treinador e não uma convocatória confirmada. Segundo o Dia de Jogo, Gimenez está cedido pelo AC Milan até 30 de junho de 2027. O plantel volta ao trabalho a 1 de janeiro, no Dragão.",
+ sources:[["Record","https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/santiago-gimenez-furou-a-folga"],["Dia de Jogo","https://diadejogo.pt/noticias/gimenez-acelera-no-olival-para-o-classico-com-o-benfica-2026-12-30"]]},
 {date:"2026-12-29",time:"12:18",tags:["samu","gabri-veiga","borja-sainz","fcporto"],status:"Opinião",
  title:"Imprensa espanhola (AS) atribui o arranque do FC Porto a três espanhóis: Samu, Gabri Veiga e Borja Sainz",
  text:"O Portal dos Dragões resume um texto do jornal espanhol AS, assinado por Juan Lopesino, que sublinha as 15 vitórias e um empate em 16 jornadas e dá grande parte do mérito a Samu, Gabri Veiga e Borja Sainz. Números citados: Samu com seis golos nos últimos quatro jogos, Sainz com seis golos e uma assistência nos últimos seis, Veiga com três assistências nos últimos dois jogos de campeonato. É leitura da imprensa espanhola, não facto oficial; só foi possível confirmar o resumo numa fonte portuguesa.",
