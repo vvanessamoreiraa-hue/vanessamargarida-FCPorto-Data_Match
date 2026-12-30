@@ -3,6 +3,11 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-30",time:"14:58",tags:["samu","gabri-veiga","borja-sainz","fcporto"],status:"Opinião",dados:true,
+ title:"A Bola, citando o Sport: \"a máfia espanhola do FC Porto manda em Portugal\" — Samu, Gabri Veiga e Borja Sainz somam 28 golos",
+ text:"A Bola resume um texto do diário catalão Sport, que fala numa \"máfia espanhola\" (sem qualquer sentido de ilegalidade) a mandar no campeonato português. Números citados: os três espanhóis somam 28 golos, mais de metade dos que o FC Porto marcou na época; Gabri Veiga custou cerca de 15 milhões de euros e Borja Sainz menos de 14. O texto lembra ainda que só o Santa Clara empatou com o FC Porto na Liga (2-2) e que são talentos que a LaLiga \"nunca devia ter perdido\". É leitura de imprensa estrangeira, reportada por A Bola; os valores de transferência são os do artigo e não foram confirmados noutra fonte.",
+ bars:[["Samu + Gabri Veiga + Borja Sainz",28]],barUnit:"golos (trio espanhol, segundo o Sport)",
+ sources:[["A Bola","https://www.abola.pt/noticias/a-mafia-espanhola-do-fc-porto-manda-em-portugal-2026123014582505752"]]},
 {date:"2026-12-30",time:"13:04",tags:["samu","fcporto"],status:"Por confirmar",
  title:"Samu não quer sair em janeiro e a SAD não pensa em vendê-lo, segundo O Jogo e Record",
  text:"O Dia de Jogo resume o que escrevem O Jogo e o Record: o avançado não está interessado em propostas nem em abordagens para sair em janeiro e está aberto a renovar, e a SAD não equaciona vendê-lo nesta janela. Os dois lados querem um novo contrato, mas não são conhecidos os termos. Tem contrato até 2029 e cláusula de 100 milhões de euros; Tottenham e Chelsea surgem entre os clubes ingleses interessados. Não há declarações do jogador nem comunicado do clube: são leituras dos jornais.",
