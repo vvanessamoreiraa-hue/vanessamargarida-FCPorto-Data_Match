@@ -3,6 +3,10 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-30",time:"",tags:["fcporto"],status:"Opinião",
+ title:"José Boto, ex-diretor de futebol do Flamengo, diz que não fecha a porta ao FC Porto nem ao Sporting",
+ text:"Em entrevista ao Foot Mercato, citada pelo Portal dos Dragões, José Boto (que deixou há pouco o cargo de diretor de futebol do Flamengo e passou onze anos ligado ao Benfica como observador e coordenador de prospeção) afirmou que não tem problemas em trabalhar em nenhum clube e que, se for o FC Porto, \"será o FC Porto\". São palavras suas, sem qualquer contacto ou proposta confirmados pelo clube; só encontrámos esta fonte.",
+ sources:[["Portal dos Dragões","https://www.fcporto.ws/jose-boto-abre-a-porta-ao-fc-porto-nao-fecho-nenhuma-porta/"]]},
 {date:"2026-12-30",time:"02:29",tags:["farioli","fcporto"],status:"Por confirmar",
  title:"Antevisão FC Porto-Benfica (Taça da Liga, 5 de janeiro, 20h15): dragões com 46 pontos, benfiquistas com 43",
  text:"O Dia de Jogo prepara a meia-final de 5 de janeiro, às 20h15: o FC Porto venceu os últimos cinco jogos (14 golos marcados, 7 sofridos, uma só baliza a zero) e o Benfica marcou 20 golos nos últimos cinco. Na época, o FC Porto tem 21 vitórias, 2 empates e 3 derrotas (55 golos marcados, 22 sofridos). Desde 2005 há 54 jogos oficiais entre os dois, com 27 vitórias portistas, 13 empates e 14 derrotas, e o Benfica não ganha ao FC Porto desde abril de 2025 (último encontro: 3-1 para o FC Porto, a 20 de setembro). Do lado portista, Gimenez está lesionado, Martim Fernandes está a recuperar e Prpic já saiu emprestado ao Levante. A hora está confirmada por duas fontes; o local não: o Dia de Jogo escreve Estádio do Dragão, mas o Mais Futebol só refere que a antevisão será em Leiria e o Record falava em Leiria. Fica por confirmar.",
