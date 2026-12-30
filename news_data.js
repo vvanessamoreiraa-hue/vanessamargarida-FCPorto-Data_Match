@@ -3,6 +3,10 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-30",time:"16:58",tags:["fcporto"],status:"Por confirmar",
+ title:"FC Porto-Rio Ave marcado para sábado, 23 de janeiro, às 20h30, no Dragão (19.ª jornada)",
+ text:"O Super Portistas, que diz basear-se no site oficial do clube, noticia que a receção ao Rio Ave é no sábado, 23 de janeiro, às 20h30, no Estádio do Dragão, para a 19.ª jornada da Liga, com transmissão da Sport TV. A Bola tinha apontado o dia 24 de janeiro para este jogo, pelo que a data mais recente corrige essa indicação. Não foi possível abrir a página oficial do clube para confirmar, por isso fica por confirmar.",
+ sources:[["Super Portistas","https://superportistas.pt/noticias/futebol/fc-porto-recebe-o-rio-ave-a-23-de-janeiro-as-20h30/"],["A Bola","https://www.abola.pt/noticias/janeiro-de-cortar-o-folego-para-o-fc-porto-2026123016460170192"]]},
 {date:"2026-12-30",time:"18:00",tags:["farioli","fcporto"],status:"Por confirmar",
  title:"A Bola: janeiro \"de cortar o fôlego\" para o FC Porto, com até oito jogos e estágio em Tróia",
  text:"A Bola faz o balanço de um janeiro muito carregado: meia-final da Taça da Liga com o Benfica a 5 de janeiro, final a 9 (só se vencer) e visita ao Braga a 10 de janeiro, que passa para 12 se os dragões chegarem à final. Seguem-se Alverca (fora), Slavia Praga (casa, Liga dos Campeões), Rio Ave (casa, 24 de janeiro), LASK Linz (fora, Liga dos Campeões, cerca de 27 de janeiro) e Arouca (fora, no fim do mês). Os jogos da Taça da Liga e do Braga coincidem com o que já tinha sido noticiado por Dia de Jogo e Portal dos Dragões; as datas de Rio Ave e LASK vêm só do excerto de A Bola e as restantes não estão indicadas. Há também estágio em Tróia. O Sport TV acrescenta que o plantel só volta a treinar na sexta-feira (1 de janeiro) para preparar o clássico.",
