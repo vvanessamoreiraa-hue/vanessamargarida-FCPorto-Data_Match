@@ -3,6 +3,12 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-30",time:"02:29",tags:["farioli","fcporto"],status:"Por confirmar",
+ title:"Antevisão FC Porto-Benfica (Taça da Liga, 5 de janeiro, 20h15): dragões com 46 pontos, benfiquistas com 43",
+ text:"O Dia de Jogo prepara a meia-final de 5 de janeiro, às 20h15: o FC Porto venceu os últimos cinco jogos (14 golos marcados, 7 sofridos, uma só baliza a zero) e o Benfica marcou 20 golos nos últimos cinco. Na época, o FC Porto tem 21 vitórias, 2 empates e 3 derrotas (55 golos marcados, 22 sofridos). Desde 2005 há 54 jogos oficiais entre os dois, com 27 vitórias portistas, 13 empates e 14 derrotas, e o Benfica não ganha ao FC Porto desde abril de 2025 (último encontro: 3-1 para o FC Porto, a 20 de setembro). Do lado portista, Gimenez está lesionado, Martim Fernandes está a recuperar e Prpic já saiu emprestado ao Levante. A hora está confirmada por duas fontes; o local não: o Dia de Jogo escreve Estádio do Dragão, mas o Mais Futebol só refere que a antevisão será em Leiria e o Record falava em Leiria. Fica por confirmar.",
+ dados:true,
+ bars:[["Pontos FC Porto",46],["Pontos Benfica",43]],barUnit:"pts",
+ sources:[["Dia de Jogo","https://diadejogo.pt/noticias/antevisao-fc-porto-benfica-2026-12-30"],["Mais Futebol","https://maisfutebol.iol.pt/fc-porto/liga/fc-porto-estagia-em-troia-antes-de-defrontar-o-benfica-na-taca-da-liga"]]},
 {date:"2026-12-30",time:"02:20",tags:["gimenez","farioli","fcporto"],status:"Confirmada",
  title:"Gimenez furou a folga e foi ao Olival acelerar a recuperação; Farioli quer-o na meia-final com o Benfica",
  text:"O avançado, que está fora desde a lesão no tornozelo esquerdo sofrida no 2-2 com o Santa Clara (5 de dezembro), apareceu no Olival no primeiro dia de folga concedido por Farioli e já faz trabalho no relvado. O Record e o Dia de Jogo apontam o regresso à meia-final da Taça da Liga com o Benfica, a 5 de janeiro, em Leiria, mas é uma expectativa do treinador e não uma convocatória confirmada. Segundo o Dia de Jogo, Gimenez está cedido pelo AC Milan até 30 de junho de 2027. O plantel volta ao trabalho a 1 de janeiro, no Dragão.",
