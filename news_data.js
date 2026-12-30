@@ -3,6 +3,10 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-30",time:"",tags:["fcporto"],status:"Confirmada",
+ title:"Braga-FC Porto (10 de janeiro) pode ser adiado para 10 de fevereiro se os dragões chegarem à final da Taça da Liga",
+ text:"A visita ao Braga está marcada para domingo, 10 de janeiro, às 20h30 (17.ª jornada), mas só 24 horas depois da final da Taça da Liga, a 9 de janeiro. Se o FC Porto vencer o Benfica na meia-final de 5 de janeiro, em Leiria, e chegar à final, o jogo passa para 10 de fevereiro, segundo o comunicado oficial n.º 357 da Liga Portugal. Há ainda uma segunda data possível, entre 16 e 18 de fevereiro, se o FC Porto garantir o acesso direto aos oitavos de final da Liga dos Campeões, hipótese que a imprensa considera muito improvável. Se perder com o Benfica, o jogo mantém-se a 10 de janeiro.",
+ sources:[["Dia de Jogo","https://diadejogo.pt/noticias/braga-fc-porto-depende-do-classico-com-o-benfica-2026-12-30"],["O Jogo","https://ojogo.pt/futebol/artigo/fc-porto-com-calendario-apertado-benfica-estagio-e-possivel-adiamento-do-jogo-em-braga/18164075"],["Portal dos Dragões","https://www.fcporto.ws/fc-porto-presenca-na-final-da-taca-da-liga-obriga-a-adiar-visita-ao-braga/"]]},
 {date:"2026-12-30",time:"",tags:["fcporto"],status:"Opinião",
  title:"José Boto, ex-diretor de futebol do Flamengo, diz que não fecha a porta ao FC Porto nem ao Sporting",
  text:"Em entrevista ao Foot Mercato, citada pelo Portal dos Dragões, José Boto (que deixou há pouco o cargo de diretor de futebol do Flamengo e passou onze anos ligado ao Benfica como observador e coordenador de prospeção) afirmou que não tem problemas em trabalhar em nenhum clube e que, se for o FC Porto, \"será o FC Porto\". São palavras suas, sem qualquer contacto ou proposta confirmados pelo clube; só encontrámos esta fonte.",

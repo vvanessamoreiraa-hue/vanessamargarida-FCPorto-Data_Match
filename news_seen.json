@@ -1,14 +1,13 @@
 {
- "last_run": "2026-12-30T12:30:00.000Z",
+ "last_run": "2026-12-30T13:35:00.000Z",
  "note": "22/12 ~16h30: sorteio Taça (Mafra) enviado.",
  "seen": [
-  "pesquisas 30/12 05h25: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; 1 nova (antevisão Dia de Jogo FC Porto-Benfica, 5/1 20h15, local por confirmar Dragão vs Leiria); balanço Farioli 25/12 e Personalidade do Ano já publicados; bilhetes ignorados; fcporto.pt horários não abriu; zerozero não consultado",
-  "pesquisas 30/12 06h25: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas, geral e zerozero pesquisadas; nada novo (mercado cirúrgico, 'ambição fome e desejo', 8 golos sofridos, Tróia, bilhetes já publicados/ignorados; capas O Jogo/Record sem FC Porto: Benfica 3-1 Sporting); página privada = repo (hash igual); artigos de abola/ojogo/record não abertos, só título/excerto",
   "pesquisas 30/12 07h30: todas as 4 pesquisas feitas (fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas, geral) + mercado; nada novo (Farioli mercado cirúrgico 25/12 e elogio ao clube 27/12 já publicados; Tróia, treino aberto, folga, bilhetes, basquetebol ignorados/publicados); zerozero só via pesquisa; página privada = repo",
   "pesquisas 30/12 08h30: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas, geral e zerozero pesquisadas; nada novo (PD 'silêncio FPF/receita de Natal Samu' = conferência pós-Nacional já publicada; Tróia, folga, bilhetes, Gonçalo Alves, Conceição/Pinto da Costa ignorados ou publicados); artigos não todos abertos, só título/excerto; página privada = repo",
   "pesquisas 30/12 09h30: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; nada novo (balanço 2026/piloto automático Farioli = 25/12 já publicado; Tróia, folga, bilhetes ignorados/publicados); zerozero não consultado; artigos só título/excerto; página privada = repo (news_data.js inalterado desde última verificação)",
   "pesquisas 30/12 10h25: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; nada novo (Tróia, mini-férias, bilhetes esgotados, 'doze jovens' = outubro, Fresneda/Arsenal não é jogador do FC Porto); zerozero não consultado; página privada = repo (sha256 igual)",
   "pesquisas 30/12 11h25: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; 1 nova (José Boto/Foot Mercato, só fcporto.ws); resto já publicado (amarelos 23/12, Tróia, bilhetes ignorados); zerozero só aparece na pesquisa geral (não aberto)",
-  "pesquisas 30/12 12h25: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; nada novo (processo disciplinar Farioli, solidez defensiva, Tróia, folga, Gimenez, Boto já publicados); fcporto.ws home e zerozero não abriram (bloqueio/aprovação); página privada = repo (mesmo tamanho 80677)"
+  "pesquisas 30/12 12h25: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; nada novo (processo disciplinar Farioli, solidez defensiva, Tróia, folga, Gimenez, Boto já publicados); fcporto.ws home e zerozero não abriram (bloqueio/aprovação); página privada = repo (mesmo tamanho 80677)",
+  "pesquisas 30/12 13h25: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; 1 nova (Braga-FC Porto adiável para 10/2, Dia de Jogo+PD+O Jogo); Samu 'imune ao mercado' já publicado; zerozero só via pesquisa; artigos O Jogo não abriram (client_error)"
  ]
 }
