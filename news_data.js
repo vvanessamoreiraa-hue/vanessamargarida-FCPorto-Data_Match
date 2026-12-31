@@ -3,6 +3,11 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-31",time:"09:39",tags:["borja-sainz","fcporto"],status:"Confirmada",dados:true,
+ title:"Borja Sainz marca a cada 68,5 minutos na Liga: segundo mais eficaz da Europa, só atrás de Raphinha",
+ text:"Segundo o Dia de Jogo, o extremo espanhol leva 9 golos em 617 minutos de campeonato, ou seja, um golo a cada 68,5 minutos. Na comparação europeia do jornal só o brasileiro Raphinha (Barcelona), com um golo a cada 52,6 minutos, faz melhor, e Sainz fica à frente de Lepaul (Rennes) e de Pavlidis (Benfica). Foi titular em 5 das 16 jornadas e marcou nas cinco; os outros quatro golos surgiram a entrar do banco. O Record já tinha dado nota da aceleração de Sainz face a Pavlidis, Suárez e Prestianni.",
+ bars:[["Raphinha (La Liga)",52.6],["Borja Sainz",68.5]],barUnit:"minutos por golo",
+ sources:[["Dia de Jogo","https://diadejogo.pt/noticias/borja-sainz-marca-a-cada-68-5-minutos-na-liga-2026-12-31"],["Record","https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/borja-sainz-acelera-contra-o-cronometro-e-ultrapassa-pavlidis-suarez-e-prestianni"]]},
 {date:"2026-12-31",time:"09:08",tags:["gabri-veiga","fcporto"],status:"Confirmada",dados:true,
  title:"Gabri Veiga soma 9 golos e 8 assistências em 24 jogos e está perto de um inédito duplo-duplo",
  text:"Segundo o Portal dos Dragões e A Bola, o médio espanhol leva 9 golos e 8 assistências em 24 jogos esta época, ou seja, 17 participações diretas em golos, e nunca chegou a dois dígitos em ambas as categorias na mesma temporada. Os melhores registos da carreira são 11 golos (2022/23, no Celta) e 12 assistências (2025/26, no FC Porto). Na Liga, só em cinco das 16 jornadas ficou sem marcar nem assistir (11 em que teve intervenção, segundo A Bola), e frente ao Nacional deu duas assistências. As duas fontes divergem ligeiramente no que lhe falta para os 10 golos e 10 assistências, por isso não se fixa essa conta.",
