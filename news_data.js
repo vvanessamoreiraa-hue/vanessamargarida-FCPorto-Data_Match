@@ -3,6 +3,15 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-30",time:"20:45",tags:["farioli","fcporto"],status:"Opinião",
+ title:"A Bola: FC Porto-Benfica na Taça da Liga é o \"clássico do bluff\", com Farioli e Marco Silva a pensarem no campeonato",
+ text:"Numa crónica de opinião, Hugo do Carmo defende que a meia-final da Taça da Liga, a 5 de janeiro, deverá ter Farioli e Marco Silva a jogar com cautela e a lançar equipas com segundas linhas, porque o grande objetivo de ambos é o campeonato e nenhum quer arriscar o desgaste de uma derrota que deixe marcas. É leitura do autor, não informação do clube.",
+ sources:[["A Bola","https://www.abola.pt/noticias/fc-porto-benfica-o-classico-do-bluff-2026123020452080938"]]},
+{date:"2026-12-30",time:"17:13",tags:["fcporto"],status:"Confirmada",dados:true,
+ title:"FC Porto partilha com o Santa Clara o melhor registo defensivo da Liga: 13 golos sofridos em 16 jornadas",
+ text:"Depois da 16.ª jornada, o FC Porto e o Santa Clara são as defesas menos batidas da Primeira Liga, com 13 golos sofridos cada. Seguem-se Benfica e Arouca (14), Gil Vicente e Vitória SC (15) e o Sporting (16). Números do Portal dos Dragões, que são fáceis de conferir na tabela da Liga.",
+ bars:[["FC Porto",13],["Santa Clara",13],["Benfica",14],["Arouca",14],["Gil Vicente",15],["Vitória SC",15],["Sporting",16]],barUnit:"golos sofridos (16 jornadas)",
+ sources:[["Portal dos Dragões","https://fcporto.ws/fc-porto-partilha-estatuto-de-melhor-defesa-da-primeira-liga-com-outra-equipa-nao-nao-e-benfica-nem-sporting"]]},
 {date:"2026-12-31",time:"08:55",tags:["fcporto"],status:"Por confirmar",
  title:"Mazurek, médio polaco do Salzburgo, diz que recusou o FC Porto no verão: \"Havia outras opções\"",
  text:"O Dia de Jogo, que cita o Bola na Rede, que por sua vez cita o jornal polaco Meczyki, conta que Bartosz Mazurek, médio polaco de 19 anos que passou do Jagiellonia para o Red Bull Salzburgo, terá recusado uma proposta de 6 milhões de euros do FC Porto no verão. Segundo o jogador, os dragões garantiram-lhe um lugar na rotação, o que não o convenceu, e o Benfica era uma das outras opções. Vem de uma cadeia de citações e não foi possível confirmar em fonte oficial, por isso fica por confirmar.",
