@@ -3,6 +3,10 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-30",time:"17:30",tags:["farioli","fcporto"],status:"Por confirmar",
+ title:"A Bola: estágio de Tróia (1 a 4 de janeiro) vai focar as bolas paradas defensivas, com Lino Godinho em destaque",
+ text:"Segundo A Bola, o FC Porto aproveita o estágio em Tróia para corrigir os golos sofridos em lances de bola parada, que se repetiram em quatro jogos seguidos. O trabalho passa também por variantes físicas, espírito de grupo e recuperar a solidez defensiva, com Lino Godinho, responsável pelas bolas paradas, a ter papel central, sobretudo na posição no primeiro poste e nas marcações. O objetivo é preparar o clássico com o Benfica, nas meias-finais da Taça da Liga. O estágio e o treino aberto de dia 1 estão confirmados por várias fontes; o foco nas bolas paradas vem apenas de A Bola.",
+ sources:[["A Bola","https://www.abola.pt/noticias/fc-porto-este-vai-ser-um-dos-focos-centrais-do-estagio-em-troia-2026123016192898657"],["Dia de Jogo","https://diadejogo.pt/noticias/treino-aberto-e-estagio-em-troia-antes-do-benfica-2026-12-31"]]},
 {date:"2026-12-31",time:"09:39",tags:["borja-sainz","fcporto"],status:"Confirmada",dados:true,
  title:"Borja Sainz marca a cada 68,5 minutos na Liga: segundo mais eficaz da Europa, só atrás de Raphinha",
  text:"Segundo o Dia de Jogo, o extremo espanhol leva 9 golos em 617 minutos de campeonato, ou seja, um golo a cada 68,5 minutos. Na comparação europeia do jornal só o brasileiro Raphinha (Barcelona), com um golo a cada 52,6 minutos, faz melhor, e Sainz fica à frente de Lepaul (Rennes) e de Pavlidis (Benfica). Foi titular em 5 das 16 jornadas e marcou nas cinco; os outros quatro golos surgiram a entrar do banco. O Record já tinha dado nota da aceleração de Sainz face a Pavlidis, Suárez e Prestianni.",
