@@ -3,6 +3,10 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-31",time:"20:49",tags:["fcporto"],status:"Por confirmar",
+ title:"Dia de Jogo: Roma travou FC Porto e Benfica por Ziólkowski, defesa-central polaco hoje emprestado ao Monza",
+ text:"Segundo o Dia de Jogo, o FC Porto tentou contratar no verão o defesa-central polaco Jan Ziólkowski, de 21 anos, mas a Roma recusou: recebeu quatro propostas (FC Porto, Benfica, Marselha e Bétis), nenhuma chegou ao valor pedido, que seria de pelo menos 20 milhões de euros (estimativa sem confirmação oficial). Os valores oferecidos pelo FC Porto não foram revelados. O jogador acabou cedido ao Monza, por empréstimo de 500 mil euros e opção de compra de 18 milhões, o que a imprensa italiana confirmou em agosto; o interesse do FC Porto só aparece nesta notícia.",
+ sources:[["Dia de Jogo","https://diadejogo.pt/noticias/roma-travou-fc-porto-e-benfica-por-ziolkowski-2026-12-31"],["Tuttomercatoweb (empréstimo ao Monza)","https://www.tuttomercatoweb.com/serie-a/monza-fatta-arrivo-ziolkowski-roma-opzione-riscatto-2267431"]]},
 {date:"2026-12-31",time:"16:30",tags:["fcporto"],status:"Por confirmar",
  title:"CNID vai queixar-se à ERC por o FC Porto impedir perguntas da CMTV e do NOW nas conferências de imprensa",
  text:"Segundo o Super Portistas, que indica ter por base uma notícia do Record, a CNID (associação de jornalistas de desporto) vai apresentar uma exposição formal à ERC contra o FC Porto, que há cerca de dois meses não deixa os repórteres da CMTV e do NOW fazer perguntas nas conferências de imprensa. A CNID considera a restrição deliberada e continuada e pede uma intervenção do regulador. Ainda não li a posição do clube nem a notícia original do Record.",
