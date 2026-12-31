@@ -3,6 +3,10 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-31",time:"16:30",tags:["fcporto"],status:"Por confirmar",
+ title:"CNID vai queixar-se à ERC por o FC Porto impedir perguntas da CMTV e do NOW nas conferências de imprensa",
+ text:"Segundo o Super Portistas, que indica ter por base uma notícia do Record, a CNID (associação de jornalistas de desporto) vai apresentar uma exposição formal à ERC contra o FC Porto, que há cerca de dois meses não deixa os repórteres da CMTV e do NOW fazer perguntas nas conferências de imprensa. A CNID considera a restrição deliberada e continuada e pede uma intervenção do regulador. Ainda não li a posição do clube nem a notícia original do Record.",
+ sources:[["Super Portistas","https://superportistas.pt/noticias/futebol/cnid-apresenta-queixa-a-erc-contra-o-fc-porto-por-limitar-perguntas-da-cmtv-e-now"]]},
 {date:"2026-12-31",time:"14:38",tags:["fcporto"],status:"Por confirmar",
  title:"Portal dos Dragões: FC Porto estará atento a Milton Delgado, médio argentino do Boca Juniors, e poderá ter concorrência europeia",
  text:"Segundo o Portal dos Dragões, o FC Porto acompanha o jovem médio argentino Milton Delgado, cujas exibições têm despertado interesse de vários clubes europeus, o que pode significar concorrência se os dragões avançarem. Não há proposta nem negociação em curso e o texto não indica valores nem cita outra fonte. O interesse do FC Porto no jogador já tinha sido noticiado pela imprensa argentina (El Intransigente) em 2026, mas a notícia de hoje não está confirmada por segunda fonte portuguesa.",
