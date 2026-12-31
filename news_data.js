@@ -3,6 +3,18 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-31",time:"14:38",tags:["fcporto"],status:"Por confirmar",
+ title:"Portal dos Dragões: FC Porto estará atento a Milton Delgado, médio argentino do Boca Juniors, e poderá ter concorrência europeia",
+ text:"Segundo o Portal dos Dragões, o FC Porto acompanha o jovem médio argentino Milton Delgado, cujas exibições têm despertado interesse de vários clubes europeus, o que pode significar concorrência se os dragões avançarem. Não há proposta nem negociação em curso e o texto não indica valores nem cita outra fonte. O interesse do FC Porto no jogador já tinha sido noticiado pela imprensa argentina (El Intransigente) em 2026, mas a notícia de hoje não está confirmada por segunda fonte portuguesa.",
+ sources:[["Portal dos Dragões","https://www.fcporto.ws/fc-porto-estara-atento-a-milton-delgado-e-podera-enfrentar-concorrencia-europeia/"],["El Intransigente","https://elintransigente.com/2026/09/boca-milton-delgado-porto-2/"]]},
+{date:"2026-12-31",time:"14:12",tags:["fcporto"],status:"Opinião",
+ title:"IA consultada pela A Bola aponta o FC Porto como campeão nacional e vencedor da Taça de Portugal em 2027",
+ text:"Segundo o Dia de Jogo, que resume um exercício de A Bola, um modelo de inteligência artificial escolheu os vencedores de 2027 em mais de trinta competições. O FC Porto surge como campeão da Liga, com o Benfica como principal rival, e também como vencedor da Taça de Portugal; a Taça da Liga fica para o Sporting. É uma previsão sem valor oficial, e o texto não indica probabilidades para o FC Porto.",
+ sources:[["Dia de Jogo","https://diadejogo.pt/noticias/ia-aponta-fc-porto-campeao-e-real-madrid-na-champions-2026-12-31"]]},
+{date:"2026-12-31",time:"14:08",tags:["farioli","fcporto"],status:"Por confirmar",dados:true,
+ title:"FC Porto de Farioli a uma vitória de um registo inédito: dois pontos perdidos na primeira volta em duas épocas seguidas",
+ text:"Segundo o Portal dos Dragões, que resume uma notícia do Maisfutebol, nenhum clube perdeu apenas dois pontos na primeira volta do campeonato em duas épocas consecutivas, e o FC Porto de Farioli está a uma vitória de o conseguir. A página só dá este número; não foi possível ler o texto completo nem confirmar a conta noutra fonte.",
+ sources:[["Portal dos Dragões","https://fcporto.ws/fc-porto-de-farioli-a-uma-vitoria-de-registo-inedito-na-historia-em-portugal"]]},
 {date:"2026-12-30",time:"17:30",tags:["farioli","fcporto"],status:"Por confirmar",
  title:"A Bola: estágio de Tróia (1 a 4 de janeiro) vai focar as bolas paradas defensivas, com Lino Godinho em destaque",
  text:"Segundo A Bola, o FC Porto aproveita o estágio em Tróia para corrigir os golos sofridos em lances de bola parada, que se repetiram em quatro jogos seguidos. O trabalho passa também por variantes físicas, espírito de grupo e recuperar a solidez defensiva, com Lino Godinho, responsável pelas bolas paradas, a ter papel central, sobretudo na posição no primeiro poste e nas marcações. O objetivo é preparar o clássico com o Benfica, nas meias-finais da Taça da Liga. O estágio e o treino aberto de dia 1 estão confirmados por várias fontes; o foco nas bolas paradas vem apenas de A Bola.",
