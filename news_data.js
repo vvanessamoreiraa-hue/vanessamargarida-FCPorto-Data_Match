@@ -3,6 +3,11 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-31",time:"09:08",tags:["gabri-veiga","fcporto"],status:"Confirmada",dados:true,
+ title:"Gabri Veiga soma 9 golos e 8 assistências em 24 jogos e está perto de um inédito duplo-duplo",
+ text:"Segundo o Portal dos Dragões e A Bola, o médio espanhol leva 9 golos e 8 assistências em 24 jogos esta época, ou seja, 17 participações diretas em golos, e nunca chegou a dois dígitos em ambas as categorias na mesma temporada. Os melhores registos da carreira são 11 golos (2022/23, no Celta) e 12 assistências (2025/26, no FC Porto). Na Liga, só em cinco das 16 jornadas ficou sem marcar nem assistir (11 em que teve intervenção, segundo A Bola), e frente ao Nacional deu duas assistências. As duas fontes divergem ligeiramente no que lhe falta para os 10 golos e 10 assistências, por isso não se fixa essa conta.",
+ bars:[["Golos",9],["Assistências",8]],barUnit:"Gabri Veiga, 2026/27 (24 jogos)",
+ sources:[["Portal dos Dragões","https://fcporto.ws/gabri-veiga-soma-nove-golos-e-oito-assistencias-no-fc-porto-primeiro-duplo-duplo-esta-perto"],["A Bola","https://www.abola.pt/noticias/fc-porto-um-jogador-com-duplo-duplo-inedito-ao-virar-da-esquina-2026123020265603196"]]},
 {date:"2026-12-30",time:"20:45",tags:["farioli","fcporto"],status:"Opinião",
  title:"A Bola: FC Porto-Benfica na Taça da Liga é o \"clássico do bluff\", com Farioli e Marco Silva a pensarem no campeonato",
  text:"Numa crónica de opinião, Hugo do Carmo defende que a meia-final da Taça da Liga, a 5 de janeiro, deverá ter Farioli e Marco Silva a jogar com cautela e a lançar equipas com segundas linhas, porque o grande objetivo de ambos é o campeonato e nenhum quer arriscar o desgaste de uma derrota que deixe marcas. É leitura do autor, não informação do clube.",
