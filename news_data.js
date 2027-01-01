@@ -3,6 +3,18 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2027-01-01",time:"16:40",tags:["fcporto","farioli"],status:"Confirmada",
+ title:"A Bola: Farioli leva 31 jogadores para Tróia, incluindo quatro jovens (Tiago Silva, Rodrigo Teixeira, Gonçalo Fontes e Antoni Nikolov)",
+ text:"A lista de convocados para o estágio de Tróia, de preparação para a meia-final da Taça da Liga com o Benfica (dia 5, em Leiria), tem 31 jogadores. Francesco Farioli chamou quatro jovens: Tiago Silva, Rodrigo Teixeira, Gonçalo Fontes e Antoni Nikolov. O Jogo titula igualmente os 31 jogadores para o estágio; o texto não abriu.",
+ sources:[["A Bola","https://www.abola.pt/noticias/fc-porto-novidades-nos-convocados-para-o-estagio-de-troia-2027010116401410185"],["O Jogo","https://www.ojogo.pt/futebol/artigo/fc-porto-leva-31-jogadores-para-estagio-em-troia-antes-do-classico-com-o-benfica/18164757"]]},
+{date:"2027-01-01",time:"15:33",tags:["claudio-ramos","fcporto"],status:"Opinião",
+ title:"Cláudio Ramos: \"Não há melhor forma de começar o ano\" do que sentir o apoio dos adeptos no relvado do Dragão",
+ text:"Depois do treino aberto no Estádio do Dragão, o guarda-redes Cláudio Ramos usou as redes sociais para destacar a ligação entre a equipa e os adeptos, dizendo que não há melhor maneira de começar o ano do que sentir a força das bancadas dentro do relvado. São declarações do jogador.",
+ sources:[["Super Portistas","https://superportistas.pt/noticias/futebol/jogadores/claudio-ramos-destaca-forca-dos-adeptos-apos-treino-aberto-no-dragao"]]},
+{date:"2027-01-01",time:"",tags:["fcporto"],status:"Por confirmar",
+ title:"O Jogo: treino aberto no Dragão juntou mais de 27 mil adeptos",
+ text:"O Jogo titula que o treino aberto de 1 de janeiro teve euforia, cartazes e mais de 27 mil pessoas no Dragão. Não consegui abrir o texto nem confirmar o número noutra fonte desta data (A Bola fala em mais de 26 mil num direto cuja data não consegui verificar), por isso fica por confirmar.",
+ sources:[["O Jogo","https://www.ojogo.pt/multimedia/artigo/treino-aberto-do-fc-porto-euforia-cartazes-e-mais-de-27-mil-no-dragao/18164711"]]},
 {date:"2027-01-01",time:"15:34",tags:["samu","fcporto"],status:"Opinião",
  title:"Villas-Boas: Diretor Técnico da Arbitragem admitiu penálti sobre Samu no Santa Clara-FC Porto",
  text:"No editorial da revista Dragões, o presidente André Villas-Boas diz que João Ferreira, diretor técnico nacional de arbitragem, reconheceu numa reunião na FPF que houve penálti por agarrão a Samu no Santa Clara-FC Porto (2-2, 5 de dezembro). Villas-Boas aponta o erro ao árbitro António Nobre e ao VAR Hélder Malheiro, que, segundo escreve, não ajuizou bem o lance. São afirmações do presidente; a Federação não confirmou, até ao momento, o que foi dito na reunião.",
