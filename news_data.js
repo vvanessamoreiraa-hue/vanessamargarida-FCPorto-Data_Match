@@ -3,6 +3,14 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2027-01-01",time:"",tags:["bednarek","fcporto"],status:"Opinião",
+ title:"Bednarek: \"O Benfica está muito bem, mas estamos à frente e é nisso que temos de nos concentrar\"",
+ text:"Em mais um excerto da entrevista a O Jogo, o central Jan Bednarek reconhece que o Benfica está em boa forma, mas diz que o FC Porto está na frente e que é nisso que se deve concentrar. São declarações do jogador; só consegui ver o título da peça, porque o texto do O Jogo não abriu.",
+ sources:[["O Jogo","https://www.ojogo.pt/futebol/artigo/bednarek-o-benfica-esta-muito-bem-mas-estamos-a-frente-e-e-nisso-que-temos-de-nos-concentrar/18164780"]]},
+{date:"2027-01-01",time:"13:03",tags:["bednarek","fcporto"],status:"Opinião",
+ title:"Bednarek: \"Não é para entrar em pânico com os golos sofridos\"",
+ text:"Na entrevista a O Jogo, Jan Bednarek compara a frustração depois da derrota com o PSV na Liga dos Campeões à que se viveu após o Casa Pia: diz que os maus resultados geram expectativas defraudadas em adeptos e equipa, mas que a reação mostrou a ambição e a exigência do grupo. Garante que o balneário está unido, quer ganhar jogos e troféus e espera grandes momentos no fim da época. São declarações do jogador; li a versão do Portal dos Dragões (o texto de O Jogo tem o mesmo título).",
+ sources:[["Portal dos Dragões","https://www.fcporto.ws/nao-e-para-entrar-em-panico-com-os-golos-sofridos/"],["O Jogo","https://www.ojogo.pt/futebol/artigo/bednarek-nao-e-para-entrar-em-panico-com-os-golos-sofridos/18164588"]]},
 {date:"2027-01-01",time:"",tags:["fcporto","farioli"],status:"Opinião",
  title:"Editorial da revista Dragões faz balanço de 2026: 88 troféus, 15 vitórias e um empate com Farioli e críticas à centralização e à arbitragem",
  text:"O editorial da edição 481 da revista Dragões, do FC Porto, destaca que o clube é o que tem mais títulos seniores de futebol em Portugal (88), elogia a campanha de Francesco Farioli na Liga (15 vitórias e um empate nas primeiras 16 jornadas) e recorda o 2-1 em Anfield frente ao Liverpool. Critica ainda a oposição do Benfica em tribunal ao modelo de centralização dos direitos audiovisuais e pede esclarecimentos à FPF sobre arbitragem (lance de Samu nos Açores, afastamento de Gustavo Correia e Rui Silva). São posições do próprio clube; só consegui ler o resumo do Super Portistas, não o texto original em fcporto.pt.",
