@@ -3,6 +3,14 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2027-01-01",time:"09:21",tags:["alberto-costa","fcporto"],status:"Opinião",
+ title:"Dia de Jogo: Alberto Costa sem vontade de sair do FC Porto, nem pensa em nova aventura no estrangeiro",
+ text:"Segundo o Dia de Jogo (texto de 1 de janeiro, com base numa entrevista do lateral ao JN), Alberto Costa, de 23 anos, diz que não pensa em sair do FC Porto neste momento e que não admite, para já, uma nova experiência fora de Portugal, apesar de ter passado pela Juventus antes de regressar. São declarações do jogador; só consegui ler o resumo do Dia de Jogo, não a entrevista original ao JN.",
+ sources:[["Dia de Jogo","https://diadejogo.pt/noticias/alberto-costa-sem-vontade-de-sair-do-fc-porto-2027-01-01"]]},
+{date:"2027-01-01",time:"08:19",tags:["bednarek","diogo-costa","alberto-costa","gabri-veiga","pepe","fcporto"],status:"Por confirmar",
+ title:"Bednarek eleito melhor jogador da Liga em 2026 pelos leitores de O Jogo; FC Porto tem sete no onze ideal",
+ text:"Segundo o Dia de Jogo (1 de janeiro), os leitores de O Jogo elegeram Jan Bednarek o melhor jogador da I Liga em 2026, à frente de Victor Froholdt. No onze ideal (4-4-2) o FC Porto tem sete nomes: Diogo Costa na baliza, Alberto Costa, Bednarek e Kiwior na defesa, Froholdt e Gabri Veiga no meio-campo e Pepê na direita; o ataque ficou sem dragões (o texto liga isso à lesão de Samu). O resto do onze é de Benfica (Prestianni e Pavlidis) e Sporting (Maxi Araujo e Suárez). O texto recorda ainda que Bednarek foi Defesa do Mês da Liga de setembro a dezembro e Diogo Costa Guarda-Redes do Mês em dezembro. Só encontrei esta fonte, por isso fica por confirmar.",
+ sources:[["Dia de Jogo","https://diadejogo.pt/noticias/bednarek-o-melhor-de-2026-fc-porto-com-sete-no-onze-2027-01-01"]]},
 {date:"2027-01-01",time:"09:08",tags:["alberto-costa","fcporto"],status:"Opinião",
  title:"Alberto Costa: \"Vou entrar no novo ano com ainda mais fome do que em 2026\"",
  text:"Em declarações divulgadas a 1 de janeiro, o lateral Alberto Costa diz que ele e o grupo entram em 2027 com mais vontade de ganhar do que em 2026 e que querem mais vitórias e títulos. Admite que o objetivo inicial era vencer todos os jogos, o que não aconteceu, mas acha que a equipa está no bom caminho e que, para ser campeã, tem de manter a concentração nos jogos grandes e nos restantes. Sobre a Taça da Liga, diz que o FC Porto está a dois jogos de ganhar um título (a meia-final é com o Benfica). Considera os últimos 12 meses os mais importantes da sua evolução, com os primeiros títulos e a estreia pela seleção, agradece a Farioli por o ter tornado capaz de jogar em zonas interiores e vê a concorrência de Martim Fernandes de forma positiva. São declarações do jogador; o Portal dos Dragões indica o site oficial como origem, que não consegui abrir nesta corrida.",
