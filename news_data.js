@@ -3,6 +3,10 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2027-01-01",time:"",tags:["francisco-moura","fcporto","farioli"],status:"Por confirmar",
+ title:"Francisco Moura decide de cabeça um jogo de treino no Dragão, com ovação dos adeptos",
+ text:"No treino aberto de 1 de janeiro, Farioli dividiu o plantel em três equipas de oito para jogos reduzidos e, segundo o Dia de Jogo, o lateral Francisco Moura marcou de cabeça o golo decisivo num deles, ovacionado pelos mais de 27 mil adeptos presentes. A peça recorda o jogo com o Paredes em novembro, em que Moura marcou na própria baliza e saiu em lágrimas, sendo consolado e aplaudido. Só encontrei esta fonte para o golo.",
+ sources:[["Dia de Jogo","https://diadejogo.pt/noticias/francisco-moura-decide-de-cabeca-o-treino-no-dragao-2027-01-01"]]},
 {date:"2027-01-01",time:"",tags:["bednarek","fcporto"],status:"Opinião",
  title:"Bednarek: \"O Benfica está muito bem, mas estamos à frente e é nisso que temos de nos concentrar\"",
  text:"Em mais um excerto da entrevista a O Jogo, o central Jan Bednarek reconhece que o Benfica está em boa forma, mas diz que o FC Porto está na frente e que é nisso que se deve concentrar. São declarações do jogador; só consegui ver o título da peça, porque o texto do O Jogo não abriu.",
