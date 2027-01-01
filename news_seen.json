@@ -1,9 +1,7 @@
 {
- "last_run": "2027-01-01T05:25:00.000Z",
+ "last_run": "2027-01-01T06:30:00.000Z",
  "note": "22/12 ~16h30: sorteio Taça (Mafra) enviado.",
  "seen": [
-  "pesquisas 31/12 18h25: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; 1 nova (CNID/ERC queixa, Super Portistas 16h30); resto já publicado; zerozero só via pesquisa",
-  "pesquisas 31/12 19h25: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; nada novo (Murilo/Jamor é do Gil Vicente; FC Porto B ignorado); zerozero só via pesquisa; página privada = repo (96150)",
   "pesquisas 31/12 20h25: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; nada novo (janeiro exigente, maratona 7 jogos, CNID, processo Farioli já publicados); fcporto.pt/zerozero só via pesquisa; página privada = repo",
   "pesquisas 31/12 21h25: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; nada novo (Farioli dois recordes O Jogo já coberto; FC Porto B ignorado); fcporto.pt/zerozero só via pesquisa, O Jogo não abriu; página privada = repo (96150)",
   "pesquisas 31/12 22h25: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; nada novo (Mazurek 6M, Tróia, IA A Bola, Farioli solidez já publicados; basquetebol e FC Porto B ignorados); fcporto.pt/zerozero só via pesquisa; página privada = repo (96150)",
@@ -14,6 +12,7 @@
   "pesquisas 01/01 02h25: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; nada novo (Tróia, treino aberto, Braga/calendário já publicados; Marchesín e Vítor Bruno ex-; páginas O Jogo falharam, só via pesquisa); zerozero não consultado; página privada = repo",
   "pesquisas 01/01 03h25: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; nada novo (treino aberto, Tróia, calendário janeiro já publicados; Marchesín/Vítor Bruno/Fernando Sá ex-FC Porto ignorados); O Jogo só via pesquisa; página privada = repo",
   "pesquisas 01/01 04h25: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; nada novo (treino aberto, Tróia, corredor central já publicados; Marchesín/Vítor Bruno/Fernando Sá ex- ignorados); páginas só via pesquisa; zerozero não consultado; página privada = repo",
-  "pesquisas 01/01 05h25: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas, maisfutebol e geral pesquisadas; nada novo (treino aberto, Tróia, processo Farioli já publicados; Marchesín, Vítor Bruno, Fernando Sá, Museu e resultados de 01/01/2026 ignorados); zerozero só via pesquisa; página privada = repo (sha igual)"
+  "pesquisas 01/01 05h25: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas, maisfutebol e geral pesquisadas; nada novo (treino aberto, Tróia, processo Farioli já publicados; Marchesín, Vítor Bruno, Fernando Sá, Museu e resultados de 01/01/2026 ignorados); zerozero só via pesquisa; página privada = repo (sha igual)",
+  "pesquisas 01/01 06h25: fcporto.ws, ojogo/record/abola, fcporto.pt/diadejogo/superportistas e geral pesquisadas; 1 nova (Dia de Jogo: FC Porto lidera assistências, 31/12); treino aberto, Tróia, processo Farioli já publicados; O Jogo (opinião) não abriu; zerozero só via pesquisa"
  ]
 }

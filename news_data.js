@@ -3,6 +3,11 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-12-31",time:"12:48",tags:["pepe","gabri-veiga","fcporto"],status:"Por confirmar",dados:true,
+ title:"FC Porto lidera as assistências da Liga com 30, metade delas de Pepê (8) e Gabri Veiga (7)",
+ text:"Segundo o Dia de Jogo, o FC Porto soma 30 assistências na Liga, mais do que o Benfica (28) e o Sporting (26). Pepê é o melhor assistente do campeonato, com 8, e Gabri Veiga é segundo, com 7: juntos fazem 15 das 30 (cerca de metade). Onze jogadores portistas têm pelo menos uma assistência. Os números são só da Liga, por isso não coincidem com as 8 assistências de Gabri Veiga em todas as competições já noticiadas. Só encontrei esta fonte.",
+ bars:[["FC Porto",30],["Benfica",28],["Sporting",26]],barUnit:"Assistências na Liga 2026/27",
+ sources:[["Dia de Jogo","https://diadejogo.pt/noticias/fc-porto-lidera-assistencias-com-pepe-e-gabri-veiga-2026-12-31"]]},
 {date:"2026-11-26",time:"23:08",tags:["fcporto"],status:"Por confirmar",
  title:"Fanatik: FC Porto terá iniciado contactos por Răzvan Mărincean, avançado de 17 anos do Farul Constanța, para janeiro",
  text:"Segundo o jornal romeno Fanatik, retomado pelo Portal dos Dragões, o FC Porto terá feito contactos exploratórios pelo avançado romeno Răzvan Mărincean, de 17 anos, com vista ao mercado de janeiro de 2027. Não há proposta nem acordo confirmados. O Benfica também terá procurado o jogador no verão, com uma oferta de 400 mil euros que o Farul considerou insuficiente. Só encontrei a origem romena, sem confirmação de fonte oficial.",
