@@ -3,6 +3,10 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2027-01-01",time:"13:08",tags:["diogo-costa","samu","pablo-rosario","alberto-costa","froholdt","andre-silva","fcporto"],status:"Opinião",
+ title:"\"Vamos por mais em 2027\": os votos de bom ano de Diogo Costa, Samu, Pablo Rosario, Alberto Costa, Froholdt e André Silva",
+ text:"Seis jogadores deixaram mensagens de Ano Novo aos adeptos. Diogo Costa considerou 2026 um ano incrível e espera mais títulos em 2027, lembrando que juntos são mais fortes. Samu desejou um ano melhor do que o anterior, com muitas conquistas. Pablo Rosario mostrou vontade de ir por mais. Alberto Costa pediu que os adeptos continuem a apoiar a equipa. Froholdt agradeceu o ano e espera vê-los em 2027, e André Silva falou num 2026 magnífico e em partilhar mais alegrias. Mensagens divulgadas pelo Portal dos Dragões, com origem na A Bola. São declarações dos jogadores.",
+ sources:[["Portal dos Dragões","https://www.fcporto.ws/vamos-por-mais-em-2027-os-votos-de-bom-ano-dos-jogadores-do-fc-porto/"]]},
 {date:"2027-01-01",time:"12:22",tags:["vasco-sousa","gimenez","fcporto"],status:"Confirmada",
  title:"Vasco Sousa volta ao relvado do Dragão 323 dias depois; Smalling (entorse) e João Afonso (mialgia) não treinaram",
  text:"No treino aberto de 1 de janeiro, Vasco Sousa fez treino integrado condicionado, o último passo antes de ser dado como plenamente apto, 323 dias depois de uma lesão grave. Santiago Gimenez também evoluiu para treino integrado condicionado. Chris Smalling (entorse no tornozelo esquerdo) e João Afonso (mialgia na coxa direita) não treinaram com o plantel, e Nehuén Pérez trabalhou com proteção na mão direita, mas sem gravidade. Confirmado pelo Dia de Jogo e pelo Portal dos Dragões.",
