@@ -387,7 +387,7 @@ function hcDraw(){
  let inner,note="";
  if(mode=="heat"){inner=heat(all,1);const th=[0,0,0];all.forEach(e=>th[e.x<33.3?0:e.x<66.6?1:2]++);const T=th.reduce((a,b)=>a+b,0)||1;note=`<p class="note">${all.length} ações · terço defensivo ${Math.round(th[0]/T*100)}% · médio ${Math.round(th[1]/T*100)}% · ofensivo ${Math.round(th[2]/T*100)}%</p>`}
  else{const ctx={};inner=chalk(sel(HC.team,o),cs,ctx,HC.team);HC.L=ctx.L;const P=ctx.L.filter(e=>e.t=="P");note=`<p class="note">${ctx.L.length} eventos · passes certos ${P.filter(e=>e.ok).length}/${P.length}${P.length?" ("+Math.round(P.filter(e=>e.ok).length/P.length*100)+"%)":""}</p>`}
- $("hcSv").innerHTML=pitch(inner,0,mode=="heat")+note;
+ $("hcSv").innerHTML=pitch(inner,0,mode=="heat").replace("<svg ",'<svg style="max-width:780px;max-height:64vh;display:block;margin:0 auto" ')+note;
  $("hcLg").innerHTML=mode=="heat"?'<span><i style="background:#5a82f5"></i>pouca atividade</span><span><i style="background:#aa82f5"></i>média</span><span><i style="background:#ff96aa"></i>alta</span><span><i style="background:#ffeb96"></i>muito alta</span><span>FC Porto e CD Nacional atacam sempre para a direita.</span>':'<span><i style="background:#8fbaf7"></i>passe certo</span><span><i style="background:#ffb877"></i>passe falhado (tracejado)</span><span><i style="background:#4b86e8"></i>passe-chave</span><span><i style="background:#8c6fe8"></i>assistência</span><span><i style="background:#cbbcfb"></i>remate · ⚽ golo</span><span><i style="background:#7fd1ad"></i>ações defensivas</span>'}
 $("hcC").addEventListener("click",e=>{const t=e.target,d=t.dataset||{};
  if(d.tm){HC.team=d.tm;HC.ids=new Set()}else if(d.md){HC.mode=d.md}else if(d.pe)HC.per=d.pe;
