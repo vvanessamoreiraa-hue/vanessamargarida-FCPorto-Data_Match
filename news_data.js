@@ -3,6 +3,14 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2027-01-01",time:"12:08",tags:["froholdt","fcporto"],status:"Opinião",
+ title:"Marca inclui Froholdt nos 11 talentos a seguir em 2027 e aponta para uma venda recorde, \"como Samu\"",
+ text:"Segundo o Portal dos Dragões, o jornal espanhol Marca coloca Victor Froholdt numa lista de 11 jovens talentos para 2027. O texto recorda que o FC Porto o contratou ao Copenhaga por 21 milhões de euros, que foi eleito MVP da última I Liga e que o seu perfil de médio box to box é comparado ao de Fede Valverde. Prevê ainda uma venda recorde no futuro, como a de Samu. É uma opinião do Marca; não encontrei outra fonte que confirme a lista, nem abri o original.",
+ sources:[["Portal dos Dragões","https://www.fcporto.ws/marca-elege-victor-froholdt-entre-11-talentos-para-2027-aponta-para-uma-venda-recorde-como-samu/"]]},
+{date:"2027-01-01",time:"08:38",tags:["bednarek","fcporto"],status:"Opinião",
+ title:"Bednarek, jogador do ano para O Jogo: \"Repetir os Aliados deixa-nos esfomeados\"",
+ text:"Numa entrevista a O Jogo a partir da Polónia, o defesa-central Jan Bednarek, de 30 anos, distinguido como jogador do ano, diz que quer voltar a celebrar nos Aliados com o FC Porto e que o grupo está esfomeado e entusiasmado. São declarações do jogador; só consegui ler o resumo do Portal dos Dragões, não a entrevista original.",
+ sources:[["Portal dos Dragões","https://fcporto.ws/jan-bednarek-quer-voltar-aos-aliados-com-o-fc-porto-repetir-os-aliados-deixa-nos-esfomeados"]]},
 {date:"2027-01-01",time:"09:21",tags:["alberto-costa","fcporto"],status:"Opinião",
  title:"Dia de Jogo: Alberto Costa sem vontade de sair do FC Porto, nem pensa em nova aventura no estrangeiro",
  text:"Segundo o Dia de Jogo (texto de 1 de janeiro, com base numa entrevista do lateral ao JN), Alberto Costa, de 23 anos, diz que não pensa em sair do FC Porto neste momento e que não admite, para já, uma nova experiência fora de Portugal, apesar de ter passado pela Juventus antes de regressar. São declarações do jogador; só consegui ler o resumo do Dia de Jogo, não a entrevista original ao JN.",
