@@ -3,6 +3,18 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2027-01-01",time:"12:22",tags:["vasco-sousa","gimenez","fcporto"],status:"Confirmada",
+ title:"Vasco Sousa volta ao relvado do Dragão 323 dias depois; Smalling (entorse) e João Afonso (mialgia) não treinaram",
+ text:"No treino aberto de 1 de janeiro, Vasco Sousa fez treino integrado condicionado, o último passo antes de ser dado como plenamente apto, 323 dias depois de uma lesão grave. Santiago Gimenez também evoluiu para treino integrado condicionado. Chris Smalling (entorse no tornozelo esquerdo) e João Afonso (mialgia na coxa direita) não treinaram com o plantel, e Nehuén Pérez trabalhou com proteção na mão direita, mas sem gravidade. Confirmado pelo Dia de Jogo e pelo Portal dos Dragões.",
+ sources:[["Dia de Jogo","https://diadejogo.pt/noticias/vasco-sousa-volta-ao-relvado-do-dragao-323-dias-depois-2027-01-01"],["Portal dos Dragões","https://www.fcporto.ws/fc-porto-vasco-sousa-regressa-ao-relvado-323-dias-apos-lesao-grave/"]]},
+{date:"2027-01-01",time:"",tags:["farioli","fcporto"],status:"Opinião",
+ title:"Farioli aos adeptos no Dragão: \"Sabemos do nosso valor, mas temos de querer muito mais\"",
+ text:"No fim do treino aberto, Francesco Farioli dirigiu-se às bancadas (27.225 adeptos, segundo o clube, citado pelo Dia de Jogo). Comparou o momento com o de há um ano, quando a equipa tinha muita fome, avisou que o FC Porto ainda não ganhou nada apesar de liderar a Liga e pediu energia e paixão para o resto da época. O próximo jogo é o FC Porto-Benfica, na Taça da Liga, a 5 de janeiro, às 20h15. São declarações do treinador.",
+ sources:[["Dia de Jogo","https://diadejogo.pt/noticias/farioli-avisa-os-adeptos-temos-de-querer-muito-mais-2027-01-01"]]},
+{date:"2027-01-01",time:"",tags:["diogo-costa","fcporto"],status:"Opinião",
+ title:"Diogo Costa no treino aberto: \"Espero que ganhemos juntos pelo nosso clube, juntos somos mais fortes\"",
+ text:"Antes de Farioli, o capitão Diogo Costa falou aos sócios no Dragão: disse que recebê-los no primeiro treino do ano é motivo de orgulho, como um encontro em casa, e pediu que 2027 seja conquistado em conjunto. São declarações do jogador.",
+ sources:[["Dia de Jogo","https://diadejogo.pt/noticias/diogo-costa-apela-a-uniao-no-treino-aberto-do-fc-porto-2027-01-01"],["Portal dos Dragões","https://www.fcporto.ws/diogo-costa-dirige-se-aos-adeptos-do-fc-porto-espero-que-ganhemos-juntos-pelo-nosso-clube/"]]},
 {date:"2027-01-01",time:"12:08",tags:["froholdt","fcporto"],status:"Opinião",
  title:"Marca inclui Froholdt nos 11 talentos a seguir em 2027 e aponta para uma venda recorde, \"como Samu\"",
  text:"Segundo o Portal dos Dragões, o jornal espanhol Marca coloca Victor Froholdt numa lista de 11 jovens talentos para 2027. O texto recorda que o FC Porto o contratou ao Copenhaga por 21 milhões de euros, que foi eleito MVP da última I Liga e que o seu perfil de médio box to box é comparado ao de Fede Valverde. Prevê ainda uma venda recorde no futuro, como a de Samu. É uma opinião do Marca; não encontrei outra fonte que confirme a lista, nem abri o original.",
