@@ -3,6 +3,10 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2026-11-26",time:"23:08",tags:["fcporto"],status:"Por confirmar",
+ title:"Fanatik: FC Porto terá iniciado contactos por Răzvan Mărincean, avançado de 17 anos do Farul Constanța, para janeiro",
+ text:"Segundo o jornal romeno Fanatik, retomado pelo Portal dos Dragões, o FC Porto terá feito contactos exploratórios pelo avançado romeno Răzvan Mărincean, de 17 anos, com vista ao mercado de janeiro de 2027. Não há proposta nem acordo confirmados. O Benfica também terá procurado o jogador no verão, com uma oferta de 400 mil euros que o Farul considerou insuficiente. Só encontrei a origem romena, sem confirmação de fonte oficial.",
+ sources:[["Portal dos Dragões","https://www.fcporto.ws/fc-porto-tera-iniciado-contactos-por-razvan-marincean-avancado-de-17-anos-do-farul-constanta/"],["Fanatik","https://www.fanatik.ro/fc-porto-a-pus-ochii-pe-pustiul-din-superliga-ar-fi-mutarea-inceputului-de-an-in-romania-21598908"]]},
 {date:"2026-12-31",time:"20:49",tags:["fcporto"],status:"Por confirmar",
  title:"Dia de Jogo: Roma travou FC Porto e Benfica por Ziólkowski, defesa-central polaco hoje emprestado ao Monza",
  text:"Segundo o Dia de Jogo, o FC Porto tentou contratar no verão o defesa-central polaco Jan Ziólkowski, de 21 anos, mas a Roma recusou: recebeu quatro propostas (FC Porto, Benfica, Marselha e Bétis), nenhuma chegou ao valor pedido, que seria de pelo menos 20 milhões de euros (estimativa sem confirmação oficial). Os valores oferecidos pelo FC Porto não foram revelados. O jogador acabou cedido ao Monza, por empréstimo de 500 mil euros e opção de compra de 18 milhões, o que a imprensa italiana confirmou em agosto; o interesse do FC Porto só aparece nesta notícia.",
