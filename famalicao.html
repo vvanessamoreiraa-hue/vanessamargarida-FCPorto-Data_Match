@@ -75,6 +75,82 @@ function build(){
 var t=0,iv=setInterval(function(){t++;var ok=false;try{ok=build()}catch(e){ok=t>40}if(ok||t>60)clearInterval(iv)},500);
 })();
 </script>
+<script>/*NET*/(function(){
+var S={team:"h",per:"ALL",min:3,sel:null},EVT=null,TM=null,DONE=false;
+function esc(t){return String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;")}
+function nz(t){return String(t).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9 ]/g," ").replace(/ +/g," ").trim()}
+function phGet(n){var v=null;try{v=localStorage.getItem("ph:"+encodeURIComponent(n))}catch(e){}if(v)return v;var P=MDX.ph;if(!P)return null;var k=nz(n);if(P[k])return P[k];var t=k.split(" "),b=null,sc=0;Object.keys(P).forEach(function(q){var c=0;q.split(" ").forEach(function(w){if(w.length>2&&t.indexOf(w)>=0)c+=w.length});if(c>sc){sc=c;b=q}});return sc>=4?P[b]:null}
+function PR(s){return (s||"").split(";").filter(Boolean).map(function(r){var a=r.split(",");return{m:+a[0],p:+a[1],t:a[2],ok:+a[3],x:+a[4],y:+a[5],ex:+a[6],ey:+a[7],f:+a[8]}})}
+function short(n){var w=n.split(" ");return w.length>1?w[w.length-1]:n}
+function setup(){
+ EVT={h:PR(MDX.H),a:PR(MDX.A)};
+ var hp=MDX.hp||[],la=MDX.la||[];
+ var H=MD.pl.filter(function(p){return p[0]=="h"}).map(function(p){var i=hp.findIndex(function(q){return String(q[1])==String(p[2])});return{id:i,name:p[1],sh:String(p[2]),min:p[6]||0}});
+ var A=la.map(function(q,i){return{id:23+i,name:q[1],sh:String(q[0]),min:q[4]?90:0}});
+ TM={h:{},a:{}};H.forEach(function(p){if(p.id>=0)TM.h[p.id]=p});A.forEach(function(p){TM.a[p.id]=p})}
+function compute(){
+ var E=EVT[S.team],pl=TM[S.team],st={},lk={};
+ function P(id){return st[id]||(st[id]={id:id,ok:0,att:0,key:0,fwd:0,xs:0,ys:0,n:0,to:{},from:{}})}
+ for(var i=0;i<E.length;i++){var e=E[i];if(e.x<0)continue;
+  var inP=S.per=="ALL"||(S.per=="1ST"&&e.m<=45)||(S.per=="2ND"&&e.m>45);if(!inP)continue;
+  if(!pl[e.p])continue;var s=P(e.p);s.xs+=e.x;s.ys+=e.y;s.n++;
+  if(e.t=="P"){s.att++;if(e.ok==1){s.ok++;if(e.ex>=0&&e.ex-e.x>=5)s.fwd++}if(e.f&1)s.key++;
+   if(e.ok==1&&e.ex>=0){var nx=E[i+1];if(nx&&nx.p!=e.p&&nx.x>=0&&pl[nx.p]&&nx.m-e.m<=1&&Math.hypot(nx.x-e.ex,nx.y-e.ey)<=30){var k=e.p+">"+nx.p;lk[k]=(lk[k]||0)+1;s.to[nx.p]=(s.to[nx.p]||0)+1;P(nx.p).from[e.p]=(P(nx.p).from[e.p]||0)+1}}}}
+ var pairs={};Object.keys(lk).forEach(function(k){var a=k.split(">"),x=+a[0],y=+a[1],key=Math.min(x,y)+"-"+Math.max(x,y);pairs[key]=(pairs[key]||0)+lk[k]});
+ return{st:st,pairs:pairs}}
+function pitchSvg(inner){return '<svg viewBox="-1 -3.4 107 72.4" style="width:100%;max-width:780px;max-height:62vh;display:block;margin:0 auto;border-radius:14px;background:#eef5ff"><g fill="none" stroke="#b9cdf0" stroke-width=".35"><rect x="0" y="0" width="105" height="68"/><line x1="52.5" y1="0" x2="52.5" y2="68"/><circle cx="52.5" cy="34" r="9.15"/><rect x="0" y="13.84" width="16.5" height="40.32"/><rect x="88.5" y="13.84" width="16.5" height="40.32"/><rect x="0" y="24.84" width="5.5" height="18.32"/><rect x="99.5" y="24.84" width="5.5" height="18.32"/></g><text x="52.5" y="-1" font-size="2.4" fill="#9fb3d6" text-anchor="middle">Ataque →</text>'+inner+'</svg>'}
+function nm(id){var p=TM[S.team][id];return p?short(p.name):"?"}
+function render(){
+ var host=document.getElementById("xnSv");if(!host)return;
+ var c=compute(),st=c.st,ids=Object.keys(st).map(Number).filter(function(i){return st[i].n>2});
+ var maxOk=Math.max.apply(null,ids.map(function(i){return st[i].ok}).concat([1]));
+ var s="";
+ Object.keys(c.pairs).forEach(function(k){var n=c.pairs[k];if(n<S.min)return;var a=k.split("-").map(Number);if(!st[a[0]]||!st[a[1]])return;
+  var A=st[a[0]],B=st[a[1]],x1=A.xs/A.n*1.05,y1=68-A.ys/A.n*.68,x2=B.xs/B.n*1.05,y2=68-B.ys/B.n*.68;
+  var hi=S.sel!=null&&(S.sel==a[0]||S.sel==a[1]),dim=S.sel!=null&&!hi;
+  s+='<line x1="'+x1.toFixed(1)+'" y1="'+y1.toFixed(1)+'" x2="'+x2.toFixed(1)+'" y2="'+y2.toFixed(1)+'" stroke="'+(hi?"#4b86e8":"#8fb8e8")+'" stroke-width="'+Math.min(2.4,.25+n*.11).toFixed(2)+'" stroke-linecap="round" opacity="'+(dim?.07:hi?.9:Math.min(.75,.2+n*.04)).toFixed(2)+'"/>'});
+ ids.sort(function(a,b){return st[b].ok-st[a].ok}).forEach(function(id){var p=st[id],pl=TM[S.team][id],x=p.xs/p.n*1.05,y=68-p.ys/p.n*.68,r=1.7+2.5*Math.sqrt(p.ok/maxOk),acc=p.att?p.ok/p.att:0,R=r+.9,C=2*Math.PI*R,isS=S.sel==id,dim=S.sel!=null&&!isS&&!(p.to[S.sel]||p.from[S.sel]||(st[S.sel]&&(st[S.sel].to[id]||st[S.sel].from[id])));
+  s+='<g data-id="'+id+'" style="cursor:pointer" opacity="'+(dim?.3:1)+'"><circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="'+R.toFixed(2)+'" fill="none" stroke="#e3ecf9" stroke-width=".9"/><circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="'+R.toFixed(2)+'" fill="none" stroke="#ffcf99" stroke-width=".9" stroke-dasharray="'+(C*acc).toFixed(2)+' '+C.toFixed(2)+'" transform="rotate(-90 '+x.toFixed(1)+' '+y.toFixed(1)+')"/><circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="'+r.toFixed(2)+'" fill="'+(isS?"#cfe2ff":S.team=="h"?"#fff":"#fff6ea")+'" stroke="'+(isS?"#4b86e8":"#bcd6f2")+'" stroke-width="'+(isS?.7:.4)+'"/><text x="'+x.toFixed(1)+'" y="'+(y+.95).toFixed(1)+'" font-size="2.7" font-weight="700" fill="#26365e" text-anchor="middle">'+esc(pl.sh)+'</text></g>'});
+ host.innerHTML=pitchSvg(s);
+ // resumo
+ var tot=ids.reduce(function(a,i){return a+st[i].ok},0),tat=ids.reduce(function(a,i){return a+st[i].att},0);
+ var best=null,cen=null,deg={};Object.keys(c.pairs).forEach(function(k){var n=c.pairs[k],a=k.split("-").map(Number);if(!best||n>best[0])best=[n,a[0],a[1]];if(n>=S.min){deg[a[0]]=(deg[a[0]]||0)+n;deg[a[1]]=(deg[a[1]]||0)+n}});
+ Object.keys(deg).forEach(function(i){if(!cen||deg[i]>deg[cen])cen=i});
+ document.getElementById("xnSum").innerHTML="Passes certos <b>"+tot+"/"+tat+"</b>"+(tat?" ("+Math.round(tot/tat*100)+"%)":"")+(best?" · dupla mais ligada: <b>"+esc(nm(best[1]))+" ↔ "+esc(nm(best[2]))+"</b> ("+best[0]+" passes)":"")+(cen?" · mais ligado à equipa: <b>"+esc(nm(+cen))+"</b>":"");
+ detail(c)}
+function zone(x){return x<33?"zona defensiva":x<66?"meio-campo":"zona ofensiva"}
+function detail(c){
+ var d=document.getElementById("xnDt");
+ if(S.sel==null||!c.st[S.sel]){d.innerHTML="Clica num jogador (círculo) para ver os passes dele e as ligações. Clica outra vez para limpar.";return}
+ var p=c.st[S.sel],pl=TM[S.team][S.sel],im=phGet(pl.name),ini=pl.name.split(" ").map(function(x){return x[0]}).slice(0,2).join("");
+ function top(o){var k=Object.keys(o).sort(function(a,b){return o[b]-o[a]}).slice(0,3);return k.length?k.map(function(i){return esc(nm(+i))+" ("+o[i]+")"}).join(", "):"–"}
+ var T=function(a,b){return "<div style='background:#fff;border-radius:12px;padding:7px 10px'><div style='font-size:11px;color:#7482a6;font-weight:700'>"+a+"</div><div style='font-weight:800;color:#26365e'>"+b+"</div></div>"};
+ d.innerHTML="<div style='display:flex;gap:10px;align-items:center;margin-bottom:8px'><div style='width:46px;height:46px;border-radius:50%;background:#e3ecf9;overflow:hidden;display:flex;align-items:center;justify-content:center;font-weight:800;color:#26365e;flex:none'>"+(im?"<img src='"+im+"' style='width:100%;height:100%;object-fit:cover'>":ini)+"</div><div><b style='font-size:15px'>"+esc(pl.name)+"</b><div class='note' style='margin:0'>Camisola "+esc(pl.sh)+" · "+pl.min+" min · posição média: "+zone(p.xs/p.n)+"</div></div></div><div style='display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:6px'>"+T("Passes certos",p.ok+"/"+p.att+(p.att?" ("+Math.round(p.ok/p.att*100)+"%)":""))+T("Passes para a frente",p.fwd)+T("Passes-chave",p.key)+T("Ações com bola",p.n)+T("Recebe mais de",top(p.from))+T("Passa mais para",top(p.to))+"</div>"}
+function controls(){
+ var an=MD.meta.an;
+ function b(k,v,l){return "<button class='xnb"+(S[k]==v?" on":"")+"' data-k='"+k+"' data-v='"+v+"'>"+l+"</button>"}
+ document.getElementById("xnCt").innerHTML=b("team","h","FC Porto")+b("team","a",esc(an))+"<span style='width:10px'></span>"+b("per","ALL","Jogo todo")+b("per","1ST","1.ª parte")+b("per","2ND","2.ª parte")+"<label style='display:flex;align-items:center;gap:6px;font-size:12px;color:#7482a6;font-weight:700;margin-left:6px'>Mín. passes entre dois jogadores <input id='xnMin' type='range' min='1' max='10' value='"+S.min+"' style='width:110px'><b id='xnMinV' style='color:#26365e'>"+S.min+"</b></label>"}
+function build(){
+ if(DONE)return true;
+ if(typeof MDX==="undefined"||typeof MD==="undefined"||!document.getElementById("hcSv"))return false;
+ var heat=document.getElementById("hcSv").closest(".c");if(!heat)return false;
+ var empty=!MDX.H;if(!empty)setup();
+ var st=document.createElement("style");st.textContent=".xmaps{display:grid;grid-template-columns:repeat(auto-fit,minmax(460px,1fr));gap:12px;align-items:start;margin:0 0 12px}.xmaps>.c{margin:0!important;min-width:0}.xnb{border:1px solid #dbe7ff;background:#fff;color:#26365e;border-radius:999px;padding:6px 12px;font-weight:700;font-size:12px;cursor:pointer;margin:0 4px 6px 0}.xnb.on{background:#e8f8f1;border-color:#b9e3d1}#xnNet details summary{cursor:pointer;font-weight:700;color:#4b86e8;font-size:13px;margin:4px 0}@media(max-width:560px){.xmaps{grid-template-columns:1fr}}";
+ document.head.appendChild(st);
+ var card=document.createElement("div");card.className="c";card.id="xnNet";
+ if(empty){card.innerHTML="<h2>🕸️ Rede de passes</h2><p class='note'>Ainda sem dados de ações com bola deste jogo (passes com origem, destino e jogador), por isso não dá para desenhar a rede. Os dados por evento vêm do FotMob/WhoScored e estão bloqueados de momento. Assim que existirem, a rede aparece aqui, ao lado do mapa de calor, com os jogadores clicáveis.</p>";var w0=document.createElement("div");w0.className="xmaps";heat.parentNode.insertBefore(w0,heat);w0.appendChild(heat);w0.appendChild(card);var st0=document.createElement("style");st0.textContent=".xmaps{display:grid;grid-template-columns:repeat(auto-fit,minmax(460px,1fr));gap:12px;align-items:start;margin:0 0 12px}.xmaps>.c{margin:0!important;min-width:0}@media(max-width:560px){.xmaps{grid-template-columns:1fr}}";document.head.appendChild(st0);DONE=true;return true}
+ card.innerHTML="<h2>🕸️ Rede de passes</h2><p class='note'>Cada círculo é um jogador, na posição média das suas ações. Clica num jogador para ver os passes dele.</p><div id='xnCt'></div><div id='xnSum' class='note' style='margin:4px 0 8px'></div><div id='xnSv'></div><div id='xnDt' class='ins' style='background:#f1f6ff;border-color:#dbe7ff;color:#26365e;margin-top:8px'></div><details><summary>O que estou a ver?</summary><div class='note'><b>Tamanho do círculo:</b> passes certos do jogador. <b>Anel laranja:</b> percentagem de passes certos. <b>Linhas:</b> passes trocados entre dois jogadores (quanto mais grossa, mais passes); o mínimo regula-se acima. O recetor de cada passe é o jogador da ação seguinte da equipa, por isso é uma estimativa. Dados: FotMob/Sofascore.</div></details>";
+ var wrap=document.createElement("div");wrap.className="xmaps";heat.parentNode.insertBefore(wrap,heat);wrap.appendChild(heat);wrap.appendChild(card);
+ controls();render();
+ card.addEventListener("click",function(e){var t=e.target;
+  if(t.classList&&t.classList.contains("xnb")){S[t.dataset.k]=isNaN(+t.dataset.v)?t.dataset.v:t.dataset.v;if(t.dataset.k=="team")S.sel=null;controls();render();return}
+  var g=t.closest&&t.closest("g[data-id]");if(g){var id=+g.dataset.id;S.sel=S.sel==id?null:id;render();return}
+  if(t.closest&&t.closest("svg")){S.sel=null;render()}});
+ card.addEventListener("input",function(e){if(e.target.id=="xnMin"){S.min=+e.target.value;document.getElementById("xnMinV").textContent=S.min;render()}});
+ DONE=true;return true}
+var n=0,iv=setInterval(function(){n++;var ok=false;try{ok=build()}catch(e){if(n>40){console.log(e)}}if(ok||n>80)clearInterval(iv)},500);
+})();
+</script>
 <div class="c"><h2>Alertas do jogo</h2><div id="alr"></div></div>
 <div class="c"><h2>Timeline integrada <span class="note">(eventos · momentum · xG acumulado, com os mesmos números das listas)</span></h2><div id="tl"></div><div class="lg" id="tlg"></div><div id="det" style="margin-top:12px"></div></div>
 <div class="g"><div class="c"><h2>Eventos</h2><div id="evl"></div></div><div class="c"><h2>xG acumulado — remates numerados</h2><div class="w" id="shl"></div><p class="note" id="shn"></p></div></div>
