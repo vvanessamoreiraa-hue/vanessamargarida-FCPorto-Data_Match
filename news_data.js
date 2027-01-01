@@ -3,6 +3,10 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2027-01-01",time:"",tags:["fcporto","farioli"],status:"Opinião",
+ title:"Editorial da revista Dragões faz balanço de 2026: 88 troféus, 15 vitórias e um empate com Farioli e críticas à centralização e à arbitragem",
+ text:"O editorial da edição 481 da revista Dragões, do FC Porto, destaca que o clube é o que tem mais títulos seniores de futebol em Portugal (88), elogia a campanha de Francesco Farioli na Liga (15 vitórias e um empate nas primeiras 16 jornadas) e recorda o 2-1 em Anfield frente ao Liverpool. Critica ainda a oposição do Benfica em tribunal ao modelo de centralização dos direitos audiovisuais e pede esclarecimentos à FPF sobre arbitragem (lance de Samu nos Açores, afastamento de Gustavo Correia e Rui Silva). São posições do próprio clube; só consegui ler o resumo do Super Portistas, não o texto original em fcporto.pt.",
+ sources:[["Super Portistas","https://superportistas.pt/noticias/comunicados/fc-porto-faz-balanco-de-2026-e-aponta-baterias-a-arbitragem-e-a-centralizacao/"]]},
 {date:"2027-01-01",time:"16:40",tags:["fcporto","farioli"],status:"Confirmada",
  title:"A Bola: Farioli leva 31 jogadores para Tróia, incluindo quatro jovens (Tiago Silva, Rodrigo Teixeira, Gonçalo Fontes e Antoni Nikolov)",
  text:"A lista de convocados para o estágio de Tróia, de preparação para a meia-final da Taça da Liga com o Benfica (dia 5, em Leiria), tem 31 jogadores. Francesco Farioli chamou quatro jovens: Tiago Silva, Rodrigo Teixeira, Gonçalo Fontes e Antoni Nikolov. O Jogo titula igualmente os 31 jogadores para o estágio; o texto não abriu.",
