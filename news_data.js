@@ -3,6 +3,10 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2027-01-02",time:"",tags:["fcporto"],status:"Por confirmar",
+ title:"Tomás Pérez regressa ao FC Porto após o fim do empréstimo ao Atlético Mineiro, mas deverá ser novamente emprestado",
+ text:"Segundo o Dia de Jogo, o empréstimo do médio argentino Tomás Pérez (21 anos, contrato até 2029) ao Atlético Mineiro terminou a 31 de dezembro sem que as opções de compra (5 milhões por 80% do passe, depois 5,5 milhões) fossem usadas; o clube brasileiro quis prolongar a cedência, mas o FC Porto só aceitava uma venda definitiva. O regresso ao plantel principal parece afastado e a tendência é um novo empréstimo, com destino a conhecer em janeiro. A Bola já tinha avançado em dezembro que a cedência acabaria e que o médio seria outra vez emprestado. Só o Dia de Jogo trata o fim do empréstimo em detalhe.",
+ sources:[["Dia de Jogo","https://diadejogo.pt/noticias/tomas-perez-fica-no-fc-porto-para-novo-emprestimo-2027-01-01"],["A Bola","https://www.abola.pt/noticias/fc-porto-ha-novidades-sobre-o-futuro-de-tomas-perez-2026120115053508976"]]},
 {date:"2027-01-01",time:"",tags:["francisco-moura","fcporto","farioli"],status:"Por confirmar",
  title:"Francisco Moura decide de cabeça um jogo de treino no Dragão, com ovação dos adeptos",
  text:"No treino aberto de 1 de janeiro, Farioli dividiu o plantel em três equipas de oito para jogos reduzidos e, segundo o Dia de Jogo, o lateral Francisco Moura marcou de cabeça o golo decisivo num deles, ovacionado pelos mais de 27 mil adeptos presentes. A peça recorda o jogo com o Paredes em novembro, em que Moura marcou na própria baliza e saiu em lágrimas, sendo consolado e aplaudido. Só encontrei esta fonte para o golo.",
