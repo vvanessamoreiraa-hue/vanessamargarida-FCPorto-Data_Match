@@ -3,6 +3,10 @@
 // status: "Confirmada" | "Por confirmar" | "Falsa/rumor" | "Opinião"
 // dados:true = notícia de estatísticas (separador Dados da página privada).
 window.NEWS = [
+{date:"2027-01-02",time:"09:53",tags:["francisco-moura","fcporto"],status:"Por confirmar",
+ title:"Portal dos Dragões: Francisco Moura mais perto de sair do FC Porto, com propostas de cinco países",
+ text:"O Portal dos Dragões escreve que o lateral esquerdo Francisco Moura (27 anos, contrato até junho de 2029) terá recebido propostas de clubes do Reino Unido, França, Alemanha, Itália e Espanha e que o seu futuro pode ficar definido nas próximas semanas. A Fiorentina é o único clube nomeado para este mercado de inverno; Real Betis, Hamburgo e Fiorentina já o tinham sondado no verão e o Colónia fez uma proposta que o FC Porto rejeitou. O Famalicão mantém 10% de uma futura venda. O artigo não cita fontes nem valores; o interesse da Fiorentina já estava noticiado por Dia de Jogo e O Jogo.",
+ sources:[["Portal dos Dragões","https://www.fcporto.ws/francisco-moura-mais-perto-de-sair-do-fc-porto/"],["Dia de Jogo","https://diadejogo.pt/noticias/fiorentina-estuda-avanco-por-francisco-moura-2027-01-02"]]},
 {date:"2027-01-02",time:"00:03",tags:["francisco-moura","fcporto"],status:"Por confirmar",
  title:"Fiorentina estuda avançar por Francisco Moura em janeiro; FC Porto pede 10 a 15 milhões e só aceita venda definitiva",
  text:"Segundo o Dia de Jogo, que cita a Gazzetta dello Sport, a Fiorentina quer reforçar a lateral esquerda na reabertura do mercado e tem Francisco Moura (27 anos) numa lista de quatro nomes, com Tsimikas (Liverpool), Emerson Palmieri (Marselha) e Estupiñán (Milan). O FC Porto pediria 10 a 15 milhões de euros e apenas numa venda definitiva, sem empréstimo; há notícias que apontam para pelo menos 12 a 13 milhões. O Jogo também noticia o interesse, com base na imprensa italiana. O interesse da Fiorentina já vinha desde o verão, mas nenhum valor ou proposta está confirmado oficialmente.",
